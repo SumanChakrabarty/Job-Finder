@@ -237,13 +237,14 @@
   },
   "Johnson Controls": {
     "matched_employer_names": [
-      "Johnson Controls Ireland Limited"
+      "Johnson Controls Ireland Limited",
+      "Johnson Controls Systems & Service Limited"
     ],
     "permits_by_year": {
       "2024": 1,
-      "2026": 1
+      "2026": 2
     },
-    "total_permits": 2
+    "total_permits": 3
   },
   "NTT DATA": {
     "matched_employer_names": [
@@ -296,6 +297,15 @@
       "2026": 3
     },
     "total_permits": 5
+  },
+  "Aiven": {
+    "matched_employer_names": [
+      "Aiven Ireland Limited"
+    ],
+    "permits_by_year": {
+      "2026": 1
+    },
+    "total_permits": 1
   },
   "Arista Networks": {
     "matched_employer_names": [
@@ -682,11 +692,21 @@
     },
     "total_permits": 4
   },
+  "Dillon Eustace": {
+    "matched_employer_names": [
+      "Dillon Eustace LLP"
+    ],
+    "permits_by_year": {
+      "2026": 1
+    },
+    "total_permits": 1
+  },
   "Kerry Group": {
     "matched_employer_names": [
       "Cork Kerry Community Healthcare",
       "Kerry Coaches LTD",
       "Kerry Delicatessens Limited",
+      "Kerry Farm Relief Services Society Ltd",
       "Kerry Fish Trawlers Limited",
       "Kerry Fish Trawlers Ltd",
       "Kerry Group  Services International Limited",
@@ -701,9 +721,9 @@
     ],
     "permits_by_year": {
       "2024": 236,
-      "2026": 20
+      "2026": 21
     },
-    "total_permits": 256
+    "total_permits": 257
   },
   "Auxilion": {
     "matched_employer_names": [
@@ -861,13 +881,14 @@
   "Zurich Insurance": {
     "matched_employer_names": [
       "Zurich Insurance Company Ltd",
+      "Zurich Insurance Europe AG",
       "Zurich Insurance Public Limited Company"
     ],
     "permits_by_year": {
       "2024": 12,
-      "2026": 1
+      "2026": 2
     },
-    "total_permits": 13
+    "total_permits": 14
   },
   "Abbott": {
     "matched_employer_names": [
@@ -1033,13 +1054,14 @@
   },
   "Virgin Media Ireland": {
     "matched_employer_names": [
-      "Virgin Media Ireland Limited"
+      "Virgin Media Ireland Limited",
+      "Virgin Media Television Limited"
     ],
     "permits_by_year": {
       "2024": 1,
-      "2026": 1
+      "2026": 2
     },
-    "total_permits": 2
+    "total_permits": 3
   },
   "Aon": {
     "matched_employer_names": [
@@ -1440,9 +1462,9 @@
     ],
     "permits_by_year": {
       "2024": 2,
-      "2026": 1
+      "2026": 2
     },
-    "total_permits": 3
+    "total_permits": 4
   },
   "Intel": {
     "matched_employer_names": [
@@ -1856,15 +1878,16 @@
   },
   "Merck Group": {
     "matched_employer_names": [
+      "Merck Life Science Limited",
       "Merck Millipore Limited",
       "Merck Serono Ireland Limited",
       "Merck Sharp & Dohme Ireland (Human Health) Limited"
     ],
     "permits_by_year": {
       "2024": 14,
-      "2026": 2
+      "2026": 3
     },
-    "total_permits": 16
+    "total_permits": 17
   },
   "NetApp": {
     "matched_employer_names": [
