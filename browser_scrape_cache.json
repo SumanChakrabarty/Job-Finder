@@ -5110,7 +5110,7 @@
         "source": "cognizant_direct",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -6204,7 +6204,7 @@
         "source": "johnson_controls_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -7289,7 +7289,7 @@
         "source": "microsoft_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -7304,7 +7304,7 @@
         "source": "microsoft_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -7319,7 +7319,7 @@
         "source": "microsoft_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -7334,7 +7334,7 @@
         "source": "microsoft_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -7349,7 +7349,7 @@
         "source": "microsoft_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -7364,7 +7364,7 @@
         "source": "microsoft_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -7379,7 +7379,7 @@
         "source": "microsoft_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -7394,7 +7394,7 @@
         "source": "microsoft_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -7409,7 +7409,7 @@
         "source": "microsoft_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -7424,7 +7424,7 @@
         "source": "microsoft_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -7559,7 +7559,7 @@
         "source": "microsoft_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -7574,7 +7574,7 @@
         "source": "microsoft_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -8229,11 +8229,6 @@
     "checked_at": 1787420501.8921444,
     "consecutive_failures": 64
   },
-  "Auxilion": {
-    "jobs": [],
-    "checked_at": 1798036448.1202555,
-    "consecutive_failures": 1
-  },
   "Bloomberg": {
     "jobs": [
       {
@@ -8372,8 +8367,8 @@
   },
   "Bain & Company": {
     "jobs": [],
-    "checked_at": 1798036591.6501946,
-    "consecutive_failures": 694
+    "checked_at": 1798056858.9391472,
+    "consecutive_failures": 695
   },
   "Fiserv": {
     "jobs": [
@@ -10501,7 +10496,7 @@
         "source": "siemens_direct_http",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -10516,7 +10511,7 @@
         "source": "siemens_direct_http",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -10531,7 +10526,7 @@
         "source": "siemens_direct_http",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -10546,7 +10541,7 @@
         "source": "siemens_direct_http",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -10561,7 +10556,7 @@
         "source": "siemens_direct_http",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -10576,7 +10571,7 @@
         "source": "siemens_direct_http",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       }
@@ -10897,7 +10892,7 @@
         "source": "astrazeneca_first_party",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -13122,7 +13117,7 @@
         "source": "smartrecruiters_api",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -13137,7 +13132,7 @@
         "source": "smartrecruiters_api",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -13152,7 +13147,7 @@
         "source": "smartrecruiters_api",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -13167,7 +13162,7 @@
         "source": "smartrecruiters_api",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -13458,7 +13453,7 @@
         "source": "applied_materials_ireland_newbatch",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -13548,7 +13543,7 @@
         "source": "applied_materials_ireland_newbatch",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       }
@@ -22061,7 +22056,7 @@
         "source": "hollister_ballina_direct",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -24003,7 +23998,7 @@
         "source": "dexcom_rendered_attempt2",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -24138,7 +24133,7 @@
         "source": "dexcom_rendered_attempt2",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -24153,7 +24148,7 @@
         "source": "dexcom_rendered_attempt2",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -24273,7 +24268,7 @@
         "source": "dexcom_rendered_attempt2",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       }
@@ -24930,7 +24925,7 @@
         "source": "batch51_hse_current_official_detail",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -25005,7 +25000,7 @@
         "source": "batch51_hse_current_official_detail",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -26888,7 +26883,7 @@
         "source": "aer_lingus_talentsoft_roi",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -32900,7 +32895,7 @@
         "source": "batch62_aviva_official_current_dublin_listing",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -33455,7 +33450,7 @@
         "source": "batch34-esb-alias",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -33470,7 +33465,7 @@
         "source": "batch34-esb-alias",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -33485,7 +33480,7 @@
         "source": "batch34-esb-alias",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -33500,7 +33495,7 @@
         "source": "batch34-esb-alias",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -33515,7 +33510,7 @@
         "source": "batch34-esb-alias",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -33530,7 +33525,7 @@
         "source": "batch34-esb-alias",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -33590,7 +33585,7 @@
         "source": "batch34-esb-alias",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -33935,7 +33930,7 @@
         "source": "batch34-esb-alias",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -33995,7 +33990,7 @@
         "source": "batch34-esb-alias",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -34142,7 +34137,7 @@
         "source": "dxc_batch20_rendered",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -34172,7 +34167,7 @@
         "source": "dxc_batch20_rendered",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -34187,7 +34182,7 @@
         "source": "dxc_batch20_rendered",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -34202,7 +34197,7 @@
         "source": "dxc_batch20_rendered",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -34217,7 +34212,7 @@
         "source": "dxc_batch20_rendered",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -34232,7 +34227,7 @@
         "source": "dxc_batch20_rendered",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -34247,7 +34242,7 @@
         "source": "dxc_batch20_rendered",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -34262,7 +34257,7 @@
         "source": "dxc_batch20_rendered",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -34277,7 +34272,7 @@
         "source": "dxc_batch20_rendered",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       }
@@ -34505,7 +34500,7 @@
         "source": "oracle_cx",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -34520,7 +34515,7 @@
         "source": "oracle_cx",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       },
@@ -37795,11 +37790,6 @@
     "checked_at": 1797926429.1381776,
     "consecutive_failures": 0
   },
-  "IQVIA::ireland_dedicated_v1": {
-    "jobs": [],
-    "checked_at": 1798036502.8139439,
-    "consecutive_failures": 1
-  },
   "Allianz": {
     "jobs": [
       {
@@ -37873,33 +37863,13 @@
         "source": "allianz_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": false
       }
     ],
     "checked_at": 1798036581.0280645,
     "consecutive_failures": 0
-  },
-  "SuperValu / Musgrave::attempt2_plus_new_v2": {
-    "jobs": [],
-    "checked_at": 1798036434.6818664,
-    "consecutive_failures": 1
-  },
-  "Musgrave Group (SuperValu / Centra)::friend_next4_v1": {
-    "jobs": [],
-    "checked_at": 1798036552.2082174,
-    "consecutive_failures": 1
-  },
-  "Refinitiv (LSEG)::targeted_direct_batch35_v1": {
-    "jobs": [],
-    "checked_at": 1798036451.4205384,
-    "consecutive_failures": 1
-  },
-  "ResMed::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798036447.4563434,
-    "consecutive_failures": 1
   },
   "Hewlett Packard Enterprise (HPE)::batch_dedicated_v1": {
     "jobs": [
@@ -38108,191 +38078,6 @@
     "checked_at": 1798036425.247531,
     "consecutive_failures": 0
   },
-  "Sky Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798036418.2922,
-    "consecutive_failures": 1
-  },
-  "Red Hat::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798036418.293212,
-    "consecutive_failures": 1
-  },
-  "Slack::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798036418.2932289,
-    "consecutive_failures": 1
-  },
-  "Kepak Group::targeted_direct_batch7_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798036418.4101353,
-    "consecutive_failures": 1
-  },
-  "SentinelOne": {
-    "jobs": [],
-    "checked_at": 1798036418.4834256,
-    "consecutive_failures": 1
-  },
-  "AerCap::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798036418.4935503,
-    "consecutive_failures": 1
-  },
-  "An Post::targeted_direct_batch76_anpost_rendered_oracle_v1": {
-    "jobs": [],
-    "checked_at": 1798036418.9871194,
-    "consecutive_failures": 1
-  },
-  "Micron Technology::targeted_direct_batch10_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798036419.2912,
-    "consecutive_failures": 1
-  },
-  "Nokia::targeted_direct_batch11_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798036419.3243058,
-    "consecutive_failures": 1
-  },
-  "Eli Lilly::targeted_direct_batch54_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798036419.36402,
-    "consecutive_failures": 1
-  },
-  "Texas Instruments::targeted_direct_batch11_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798036419.365607,
-    "consecutive_failures": 1
-  },
-  "Boehringer Ingelheim::targeted_direct_batch11_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798036419.4405527,
-    "consecutive_failures": 1
-  },
-  "Box::targeted_direct_batch10_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798036419.582622,
-    "consecutive_failures": 1
-  },
-  "Coloplast::targeted_direct_batch9_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798036419.6774368,
-    "consecutive_failures": 1
-  },
-  "GlaxoSmithKline (GSK)::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798036419.7300022,
-    "consecutive_failures": 1
-  },
-  "Energia Group::targeted_direct_batch5_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798036419.890836,
-    "consecutive_failures": 1
-  },
-  "Cook Medical::targeted_bulk_batch18_v1": {
-    "jobs": [],
-    "checked_at": 1798036420.8161807,
-    "consecutive_failures": 1
-  },
-  "Johnson & Johnson": {
-    "jobs": [],
-    "checked_at": 1798036422.0527976,
-    "consecutive_failures": 1
-  },
-  "ICON plc::targeted_direct_batch61_high_yield_v1": {
-    "jobs": [],
-    "checked_at": 1798036424.367501,
-    "consecutive_failures": 1
-  },
-  "CrowdStrike": {
-    "jobs": [],
-    "checked_at": 1798036425.0534132,
-    "consecutive_failures": 1
-  },
-  "Etsy": {
-    "jobs": [],
-    "checked_at": 1798036425.2537646,
-    "consecutive_failures": 1
-  },
-  "Bord Gáis Energy::targeted_direct_batch6_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798036425.7200685,
-    "consecutive_failures": 1
-  },
-  "Aldi Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798036426.5387774,
-    "consecutive_failures": 1
-  },
-  "Goodbody::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798036426.5795062,
-    "consecutive_failures": 1
-  },
-  "Forvis Mazars Ireland": {
-    "jobs": [],
-    "checked_at": 1798036427.0063727,
-    "consecutive_failures": 1
-  },
-  "Baxter International::targeted_zero_deferred_batch13_v1": {
-    "jobs": [],
-    "checked_at": 1798036427.0168655,
-    "consecutive_failures": 1
-  },
-  "Proofpoint": {
-    "jobs": [],
-    "checked_at": 1798036427.0378723,
-    "consecutive_failures": 1
-  },
-  "Infosys::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798036429.31946,
-    "consecutive_failures": 1
-  },
-  "Morgan Stanley::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798036429.451554,
-    "consecutive_failures": 1
-  },
-  "Waters Corporation::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798036429.6293097,
-    "consecutive_failures": 1
-  },
-  "Aon::targeted_direct_batch50_v1": {
-    "jobs": [],
-    "checked_at": 1798036429.6916184,
-    "consecutive_failures": 1
-  },
-  "HCLTech::targeted_direct_batch63_stuck25_v1": {
-    "jobs": [],
-    "checked_at": 1798036430.268893,
-    "consecutive_failures": 1
-  },
-  "HP (Hewlett-Packard)::friend_next4_v1": {
-    "jobs": [],
-    "checked_at": 1798036431.3555999,
-    "consecutive_failures": 1
-  },
-  "Heineken Ireland::friend_next4_v1": {
-    "jobs": [],
-    "checked_at": 1798036431.6942344,
-    "consecutive_failures": 1
-  },
-  "Aiven": {
-    "jobs": [],
-    "checked_at": 1798036431.815997,
-    "consecutive_failures": 1
-  },
-  "Merit Medical::workday_dedicated_v1": {
-    "jobs": [],
-    "checked_at": 1798036431.9758751,
-    "consecutive_failures": 1
-  },
-  "Jazz Pharmaceuticals": {
-    "jobs": [],
-    "checked_at": 1798036432.5025268,
-    "consecutive_failures": 1
-  },
   "S&P Global::friend_logic_v1": {
     "jobs": [
       {
@@ -38313,11 +38098,6 @@
     ],
     "checked_at": 1798036438.1337726,
     "consecutive_failures": 0
-  },
-  "Visa::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798036438.4119163,
-    "consecutive_failures": 1
   },
   "Agilent Technologies::friend_workday_return_v2": {
     "jobs": [
@@ -38355,31 +38135,6 @@
     "checked_at": 1798036438.4668906,
     "consecutive_failures": 0
   },
-  "Macquarie Group::targeted_direct_batch50_v1": {
-    "jobs": [],
-    "checked_at": 1798036439.5130455,
-    "consecutive_failures": 1
-  },
-  "Oliver Wyman": {
-    "jobs": [],
-    "checked_at": 1798036440.2764192,
-    "consecutive_failures": 1
-  },
-  "Haleon::targeted_direct_batch81_haleon_union_v1": {
-    "jobs": [],
-    "checked_at": 1798036440.733976,
-    "consecutive_failures": 1
-  },
-  "Zendesk::targeted_bulk_batch18_v1": {
-    "jobs": [],
-    "checked_at": 1798036441.2272015,
-    "consecutive_failures": 1
-  },
-  "Revvity (PerkinElmer)::zero_only_batch20_v1": {
-    "jobs": [],
-    "checked_at": 1798036441.3284967,
-    "consecutive_failures": 1
-  },
   "Regeneron::targeted_zero_deferred_batch13_v1": {
     "jobs": [
       {
@@ -38393,7 +38148,7 @@
         "source": "workday_api",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -38408,7 +38163,7 @@
         "source": "workday_api",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -38423,7 +38178,7 @@
         "source": "workday_api",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -38438,7 +38193,7 @@
         "source": "workday_api",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -38453,7 +38208,7 @@
         "source": "workday_api",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       },
@@ -38565,16 +38320,6 @@
     ],
     "checked_at": 1798036442.3290565,
     "consecutive_failures": 0
-  },
-  "Morningstar::targeted_direct_batch35_v1": {
-    "jobs": [],
-    "checked_at": 1798036443.7281792,
-    "consecutive_failures": 1
-  },
-  "Alkermes": {
-    "jobs": [],
-    "checked_at": 1798036446.558918,
-    "consecutive_failures": 1
   },
   "Viatris": {
     "jobs": [
@@ -38881,16 +38626,6 @@
     ],
     "checked_at": 1798036446.8025386,
     "consecutive_failures": 0
-  },
-  "Roche::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798036446.9622252,
-    "consecutive_failures": 1
-  },
-  "Thermo Fisher Scientific::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798036447.5260472,
-    "consecutive_failures": 1
   },
   "Medtronic": {
     "jobs": [
@@ -39226,7 +38961,7 @@
         "source": "workday_multi_term_detail_verified_ie",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-23T14:38:05.391973+00:00",
         "posted_age_known": true
       }
@@ -39234,119 +38969,872 @@
     "checked_at": 1798036450.4930558,
     "consecutive_failures": 0
   },
-  "DocuSign::large_nonlive_batch8_v2": {
+  "Sky Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
     "jobs": [],
-    "checked_at": 1798036455.819472,
+    "checked_at": 1798056821.6922405,
     "consecutive_failures": 1
   },
-  "Boston Consulting Group (BCG)": {
+  "Red Hat::targeted_direct_batch81_multi7_cache_lock_v1": {
     "jobs": [],
-    "checked_at": 1798036461.2435334,
+    "checked_at": 1798056821.6924472,
     "consecutive_failures": 1
   },
-  "VMware (Broadcom)::zero_only_batch20_v1": {
+  "Slack::targeted_direct_batch81_multi7_cache_lock_v1": {
     "jobs": [],
-    "checked_at": 1798036464.3580022,
+    "checked_at": 1798056821.6924686,
     "consecutive_failures": 1
   },
-  "NXP Semiconductors::zero_only_batch20_v1": {
+  "Kepak Group::targeted_direct_batch7_multi_v1": {
     "jobs": [],
-    "checked_at": 1798036474.547824,
+    "checked_at": 1798056821.8408837,
     "consecutive_failures": 1
   },
-  "Schneider Electric::targeted_bulk_batch18_v1": {
+  "SentinelOne": {
     "jobs": [],
-    "checked_at": 1798036501.0810971,
+    "checked_at": 1798056821.9379535,
     "consecutive_failures": 1
   },
-  "Capgemini::batch_dedicated_v1": {
+  "AerCap::targeted_direct_batch79_multi5_backend_rotation_v1": {
     "jobs": [],
-    "checked_at": 1798036521.012922,
+    "checked_at": 1798056822.198309,
     "consecutive_failures": 1
   },
-  "Abbott::friend_logic_v1": {
+  "Energia Group::targeted_direct_batch5_multi_v1": {
     "jobs": [],
-    "checked_at": 1798036524.6272676,
+    "checked_at": 1798056822.3968084,
+    "consecutive_failures": 1
+  },
+  "Texas Instruments::targeted_direct_batch11_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798056822.4787493,
+    "consecutive_failures": 1
+  },
+  "Aldi Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798056822.4898462,
+    "consecutive_failures": 1
+  },
+  "Box::targeted_direct_batch10_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798056822.6629848,
+    "consecutive_failures": 1
+  },
+  "Nokia::targeted_direct_batch11_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798056822.7770271,
+    "consecutive_failures": 1
+  },
+  "An Post::targeted_direct_batch76_anpost_rendered_oracle_v1": {
+    "jobs": [],
+    "checked_at": 1798056822.7867243,
+    "consecutive_failures": 1
+  },
+  "Micron Technology::targeted_direct_batch10_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798056822.8162475,
+    "consecutive_failures": 1
+  },
+  "Eli Lilly::targeted_direct_batch54_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798056822.8737502,
+    "consecutive_failures": 1
+  },
+  "Boehringer Ingelheim::targeted_direct_batch11_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798056822.9986107,
+    "consecutive_failures": 1
+  },
+  "Forvis Mazars Ireland": {
+    "jobs": [],
+    "checked_at": 1798056823.0443866,
+    "consecutive_failures": 1
+  },
+  "Goodbody::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798056823.197078,
+    "consecutive_failures": 1
+  },
+  "GlaxoSmithKline (GSK)::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798056823.2663786,
+    "consecutive_failures": 1
+  },
+  "Coloplast::targeted_direct_batch9_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798056823.4372845,
+    "consecutive_failures": 1
+  },
+  "Aon::targeted_direct_batch50_v1": {
+    "jobs": [],
+    "checked_at": 1798056823.7776983,
+    "consecutive_failures": 1
+  },
+  "Infosys::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798056823.985227,
+    "consecutive_failures": 1
+  },
+  "ICON plc::targeted_direct_batch61_high_yield_v1": {
+    "jobs": [],
+    "checked_at": 1798056824.357033,
+    "consecutive_failures": 1
+  },
+  "Morgan Stanley::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798056824.4258504,
+    "consecutive_failures": 1
+  },
+  "Waters Corporation::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798056824.5596678,
+    "consecutive_failures": 1
+  },
+  "Cook Medical::targeted_bulk_batch18_v1": {
+    "jobs": [],
+    "checked_at": 1798056824.9196806,
+    "consecutive_failures": 1
+  },
+  "HCLTech::targeted_direct_batch63_stuck25_v1": {
+    "jobs": [],
+    "checked_at": 1798056825.0074663,
+    "consecutive_failures": 1
+  },
+  "Aiven": {
+    "jobs": [],
+    "checked_at": 1798056825.0231454,
+    "consecutive_failures": 1
+  },
+  "HP (Hewlett-Packard)::friend_next4_v1": {
+    "jobs": [],
+    "checked_at": 1798056825.086392,
+    "consecutive_failures": 1
+  },
+  "Jazz Pharmaceuticals": {
+    "jobs": [],
+    "checked_at": 1798056825.1335511,
+    "consecutive_failures": 1
+  },
+  "Visa::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798056825.2573583,
+    "consecutive_failures": 1
+  },
+  "Johnson & Johnson": {
+    "jobs": [
+      {
+        "company": "Johnson & Johnson",
+        "title": "QC Specialist",
+        "location": "Ringaskiddy, Cork, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://jj.wd5.myworkdayjobs.com/job/Ringaskiddy-Cork-Ireland/QC-Specialist_R-117234",
+        "source": "jnj_workday",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": true,
+        "first_seen_at": "2026-12-23T20:16:46.018277+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "Johnson & Johnson",
+        "title": "Quality Assurance Director",
+        "location": "Ringaskiddy, Cork, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://jj.wd5.myworkdayjobs.com/job/Ringaskiddy-Cork-Ireland/Quality-Assurance-Director_R-116510",
+        "source": "jnj_workday",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": true,
+        "first_seen_at": "2026-12-23T20:16:46.018277+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "Johnson & Johnson",
+        "title": "Pr Eng Process Engineering",
+        "location": "Ringaskiddy, Cork, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://jj.wd5.myworkdayjobs.com/job/Ringaskiddy-Cork-Ireland/Pr-Eng-Process-Engineering_R-116640",
+        "source": "jnj_workday",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": true,
+        "first_seen_at": "2026-12-23T20:16:46.018277+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "Johnson & Johnson",
+        "title": "Executive Account Manager",
+        "location": "Galway, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://jj.wd5.myworkdayjobs.com/job/Galway-Ireland/Executive-Account-Manager_R-115753",
+        "source": "jnj_workday",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": true,
+        "first_seen_at": "2026-12-23T20:16:46.018277+00:00",
+        "posted_age_known": false
+      }
+    ],
+    "checked_at": 1798056825.2804885,
+    "consecutive_failures": 0
+  },
+  "Macquarie Group::targeted_direct_batch50_v1": {
+    "jobs": [],
+    "checked_at": 1798056825.4035587,
+    "consecutive_failures": 1
+  },
+  "Heineken Ireland::friend_next4_v1": {
+    "jobs": [],
+    "checked_at": 1798056825.405679,
+    "consecutive_failures": 1
+  },
+  "IQVIA::ireland_dedicated_v1": {
+    "jobs": [],
+    "checked_at": 1798056826.325547,
+    "consecutive_failures": 1
+  },
+  "Oliver Wyman": {
+    "jobs": [],
+    "checked_at": 1798056826.5260751,
+    "consecutive_failures": 1
+  },
+  "Auxilion": {
+    "jobs": [
+      {
+        "company": "Auxilion",
+        "title": "Delivery Manager",
+        "location": "Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.auxilion.com/careers/delivery-manager",
+        "source": "auxilion_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-18T20:55:12.650845+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "Auxilion",
+        "title": "Commercial B2B Sales Executive",
+        "location": "Dublin, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.auxilion.com/careers/commercial-sales-executive",
+        "source": "auxilion_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-11T00:58:57.690548+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "Auxilion",
+        "title": "Network & Security Consultant",
+        "location": "Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.auxilion.com/careers/network-security-consultant",
+        "source": "auxilion_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-04T07:31:17.705303+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "Auxilion",
+        "title": "Enterprise Account Director",
+        "location": "Dublin, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.auxilion.com/careers/enterprise-account-director",
+        "source": "auxilion_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-11T00:58:57.690548+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "Auxilion",
+        "title": "Business Development Manager",
+        "location": "Dublin, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.auxilion.com/careers/business-development-manager",
+        "source": "auxilion_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-11T00:58:57.690548+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "Auxilion",
+        "title": "Director Managed Services",
+        "location": "Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.auxilion.com/careers/director-managed-services",
+        "source": "auxilion_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-08-27T13:15:09.361829+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "Auxilion",
+        "title": "Sales Director",
+        "location": "Dublin, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.auxilion.com/careers/sales-director",
+        "source": "auxilion_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-11T00:58:57.690548+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "Auxilion",
+        "title": "Solutions Architect",
+        "location": "Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.auxilion.com/careers/solutions-architect",
+        "source": "auxilion_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-18T20:55:12.650845+00:00",
+        "posted_age_known": false
+      }
+    ],
+    "checked_at": 1798056827.6970184,
+    "consecutive_failures": 0
+  },
+  "Zendesk::targeted_bulk_batch18_v1": {
+    "jobs": [],
+    "checked_at": 1798056828.292332,
+    "consecutive_failures": 1
+  },
+  "Etsy": {
+    "jobs": [],
+    "checked_at": 1798056828.31022,
+    "consecutive_failures": 1
+  },
+  "CrowdStrike": {
+    "jobs": [],
+    "checked_at": 1798056828.352761,
+    "consecutive_failures": 1
+  },
+  "Baxter International::targeted_zero_deferred_batch13_v1": {
+    "jobs": [],
+    "checked_at": 1798056828.4001582,
+    "consecutive_failures": 1
+  },
+  "Proofpoint": {
+    "jobs": [],
+    "checked_at": 1798056828.4023833,
     "consecutive_failures": 1
   },
   "Intel::friend_logic_v1": {
     "jobs": [],
-    "checked_at": 1798036534.0902252,
+    "checked_at": 1798056828.424317,
     "consecutive_failures": 1
   },
   "Stryker::targeted_zero_deferred_batch13_v1": {
     "jobs": [],
-    "checked_at": 1798036534.1606963,
+    "checked_at": 1798056828.4276745,
     "consecutive_failures": 1
+  },
+  "Abbott::friend_logic_v1": {
+    "jobs": [],
+    "checked_at": 1798056828.4311962,
+    "consecutive_failures": 1
+  },
+  "Bord Gáis Energy::targeted_direct_batch6_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798056828.8942533,
+    "consecutive_failures": 1
+  },
+  "Roche::targeted_zero_deferred_batch17_v1": {
+    "jobs": [
+      {
+        "company": "Roche",
+        "title": "Diabetes Nurse Educator Ireland - 12 month contract",
+        "location": "Ireland",
+        "posted_text": "Posted 30+ Days Ago",
+        "posted_days_ago": 30.0,
+        "employment_type": "Contract",
+        "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Ireland/Diabetes-Nurse-Educator-Ireland---12-month-contract_202609-122673-1",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-12T17:15:56.785721+00:00",
+        "posted_age_known": true
+      }
+    ],
+    "checked_at": 1798056830.1501117,
+    "consecutive_failures": 0
+  },
+  "ResMed::targeted_zero_deferred_batch17_v1": {
+    "jobs": [
+      {
+        "company": "ResMed",
+        "title": "Senior UI/UX Designer (fixed-term 12 months)",
+        "location": "Dublin, Ireland",
+        "posted_text": "Posted 30+ Days Ago",
+        "posted_days_ago": 30.0,
+        "employment_type": "Contract",
+        "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/Dublin-Ireland/Senior-UI-UX-Designer--fixed-term-12-months-_JR_054246-1",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-09-30T22:40:50.676432+00:00",
+        "posted_age_known": true
+      }
+    ],
+    "checked_at": 1798056830.522305,
+    "consecutive_failures": 0
+  },
+  "Alkermes": {
+    "jobs": [],
+    "checked_at": 1798056830.9588249,
+    "consecutive_failures": 1
+  },
+  "Thermo Fisher Scientific::targeted_zero_deferred_batch17_v1": {
+    "jobs": [
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Account Manager - Chromatography and Mass Spectrometry",
+        "location": "Remote, Ireland",
+        "posted_text": "Posted Today",
+        "posted_days_ago": 0.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Ireland/Account-Manager---Chromatography-and-Mass-Spectrometry_R-01376154",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-19T22:12:48.842173+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Study Lead, Biopharma - Athlone, Ireland",
+        "location": "Athlone, Ireland",
+        "posted_text": "Posted Yesterday",
+        "posted_days_ago": 1.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Athlone-Ireland/Study-Lead--Biopharma---Athlone--Ireland_R-01378498-1",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": true,
+        "first_seen_at": "2026-12-23T20:16:46.018277+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Facilities Coordinator I",
+        "location": "Athlone, Ireland",
+        "posted_text": "Posted 2 Days Ago",
+        "posted_days_ago": 2.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Athlone-Ireland/Facilities-Coordinator-I_R-01377126",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-22T08:05:02.859195+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Lab Support Engineer - Client-dedicated",
+        "location": "Cork Co., Ireland",
+        "posted_text": "Posted 2 Days Ago",
+        "posted_days_ago": 2.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Cork-Co-Ireland/Lab-Support-Engineer---Client-dedicated_R-01373618",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-26T19:16:41.574470+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Project Manager II - Labs",
+        "location": "Athlone, Ireland",
+        "posted_text": "Posted 6 Days Ago",
+        "posted_days_ago": 6.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Athlone-Ireland/Project-Manager-II---Labs_R-01379860",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-19T22:12:48.842173+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Senior Account Manager",
+        "location": "Cork Co., Ireland",
+        "posted_text": "Posted 6 Days Ago",
+        "posted_days_ago": 6.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Cork-Co-Ireland/Senior-Account-Manager_R-01379317",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-19T22:12:48.842173+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Sr Data Reviewer - Cell Lab",
+        "location": "Remote, Ireland",
+        "posted_text": "Posted 7 Days Ago",
+        "posted_days_ago": 7.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Ireland/Sr-Data-Reviewer---Cell-Lab_R-01379694",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-19T22:12:48.842173+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Manager, Biopharma (Core day & Morning shift) - Athlone, Ireland",
+        "location": "Athlone, Ireland",
+        "posted_text": "Posted 7 Days Ago",
+        "posted_days_ago": 7.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Athlone-Ireland/Group-Leader--Biopharma--Core-day-shift----Athlone--Ireland_R-01348913",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-08-29T14:19:14.544848+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Senior Lab Manager",
+        "location": "Athlone, Ireland",
+        "posted_text": "Posted 7 Days Ago",
+        "posted_days_ago": 7.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Athlone-Ireland/Manager-Labs--Pharma_R-01348795",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-08-29T14:19:14.544848+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Field Application Scientist- BioProcessing Hardware & Automation",
+        "location": "Remote, Ireland",
+        "posted_text": "Posted 9 Days Ago",
+        "posted_days_ago": 9.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Ireland/Field-Application-Scientist--Upstream-BioProcessing_R-01371666-1",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-14T17:24:56.511079+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Senior Staff Scientist - Biopharma",
+        "location": "Athlone, Ireland",
+        "posted_text": "Posted 12 Days Ago",
+        "posted_days_ago": 12.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Athlone-Ireland/Senior-Staff-Scientist---Biopharma_R-01377035",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-14T17:24:56.511079+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Senior Bioproduction Account Manager - Ireland",
+        "location": "Remote, Ireland",
+        "posted_text": "Posted 12 Days Ago",
+        "posted_days_ago": 12.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Ireland/Senior-Bioproduction-account-manager---Ireland_R-01377310",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-14T17:24:56.511079+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "title": "Manager, Cell & Molecular Biology (2 years people management experience)",
+        "location": "Athlone, Ireland",
+        "posted_text": "Posted 16 Days Ago",
+        "posted_days_ago": 16.0,
+        "employment_type": "Unspecified",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Athlone-Ireland/Manager--People-Manager---Cell---Molecular-Biology---Athlone_R-01367848",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-09-30T13:28:10.958776+00:00",
+        "posted_age_known": true
+      }
+    ],
+    "checked_at": 1798056836.8189318,
+    "consecutive_failures": 0
+  },
+  "Capgemini::batch_dedicated_v1": {
+    "jobs": [
+      {
+        "company": "Capgemini",
+        "title": "Client Manager",
+        "location": "Republic of Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://careers.capgemini.com/job/Dublin-Client-Manager/1469106933/",
+        "source": "capgemini_first_party",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": true,
+        "first_seen_at": "2026-12-23T20:16:46.018277+00:00",
+        "posted_age_known": false
+      }
+    ],
+    "checked_at": 1798056838.3301234,
+    "consecutive_failures": 0
   },
   "Bank of Ireland": {
     "jobs": [],
-    "checked_at": 1798036561.9219697,
+    "checked_at": 1798056840.2632134,
     "consecutive_failures": 1
   },
-  "Central Bank of Ireland": {
+  "Haleon::targeted_direct_batch81_haleon_union_v1": {
     "jobs": [],
-    "checked_at": 1798036564.2399225,
+    "checked_at": 1798056840.545064,
     "consecutive_failures": 1
   },
   "ING": {
     "jobs": [],
-    "checked_at": 1798036564.8059483,
+    "checked_at": 1798056842.1195598,
     "consecutive_failures": 1
   },
-  "Deutsche Bank::friend_logic_v1": {
+  "Refinitiv (LSEG)::targeted_direct_batch35_v1": {
     "jobs": [],
-    "checked_at": 1798036567.2942233,
+    "checked_at": 1798056842.957803,
     "consecutive_failures": 1
   },
-  "Laya Healthcare::friend_nonlive_batch10_v1": {
+  "Merit Medical::workday_dedicated_v1": {
     "jobs": [],
-    "checked_at": 1798036569.973307,
+    "checked_at": 1798056843.6512055,
     "consecutive_failures": 1
   },
-  "Susquehanna International Group (SIG)::friend_nonlive_batch10_v1": {
+  "Revvity (PerkinElmer)::zero_only_batch20_v1": {
     "jobs": [],
-    "checked_at": 1798036580.0064235,
+    "checked_at": 1798056844.1196887,
     "consecutive_failures": 1
   },
-  "AXA Ireland::zero_only_batch20_v1": {
+  "Central Bank of Ireland": {
     "jobs": [],
-    "checked_at": 1798036581.077394,
+    "checked_at": 1798056845.2855053,
     "consecutive_failures": 1
   },
-  "Guidewire": {
+  "DocuSign::large_nonlive_batch8_v2": {
     "jobs": [],
-    "checked_at": 1798036582.1988816,
+    "checked_at": 1798056845.5233665,
     "consecutive_failures": 1
   },
-  "Advanced Micro Devices (AMD)::next_recovery_batch7_v1": {
+  "Boston Consulting Group (BCG)": {
     "jobs": [],
-    "checked_at": 1798036583.6548727,
+    "checked_at": 1798056846.3626673,
     "consecutive_failures": 1
   },
-  "Illumina": {
+  "VMware (Broadcom)::zero_only_batch20_v1": {
     "jobs": [],
-    "checked_at": 1798036586.3267245,
+    "checked_at": 1798056846.583425,
+    "consecutive_failures": 1
+  },
+  "Morningstar::targeted_direct_batch35_v1": {
+    "jobs": [],
+    "checked_at": 1798056847.458879,
     "consecutive_failures": 1
   },
   "SAP": {
     "jobs": [],
-    "checked_at": 1798036586.5290818,
+    "checked_at": 1798056850.1140835,
     "consecutive_failures": 1
   },
-  "Bruker": {
+  "SuperValu / Musgrave::attempt2_plus_new_v2": {
+    "jobs": [
+      {
+        "company": "SuperValu / Musgrave",
+        "title": "Facilities Technician",
+        "location": "Dublin, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://musgravegroup.com/vacancy/facilities-technician/",
+        "source": "batch34-musgrave-alias",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-08-24T11:11:26.698832+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "SuperValu / Musgrave",
+        "title": "Compliance Support – Branch and Central",
+        "location": "Dublin, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://musgravegroup.com/vacancy/compliance-support-branch-and-central/",
+        "source": "batch34-musgrave-alias",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-22T21:03:03.597992+00:00",
+        "posted_age_known": false
+      }
+    ],
+    "checked_at": 1798056850.597353,
+    "consecutive_failures": 0
+  },
+  "Illumina": {
     "jobs": [],
-    "checked_at": 1798036591.214043,
+    "checked_at": 1798056851.2371035,
     "consecutive_failures": 1
   },
-  "Smurfit Westrock": {
+  "Musgrave Group (SuperValu / Centra)::friend_next4_v1": {
+    "jobs": [
+      {
+        "company": "Musgrave Group (SuperValu / Centra)",
+        "title": "Facilities Technician",
+        "location": "Dublin, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://musgravegroup.com/vacancy/facilities-technician/",
+        "source": "musgrave_friend_reference",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-08-24T11:11:26.698832+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "Musgrave Group (SuperValu / Centra)",
+        "title": "Compliance Support – Branch and Central",
+        "location": "Dublin, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://musgravegroup.com/vacancy/compliance-support-branch-and-central/",
+        "source": "musgrave_friend_reference",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-22T21:03:03.597992+00:00",
+        "posted_age_known": false
+      }
+    ],
+    "checked_at": 1798056852.6857595,
+    "consecutive_failures": 0
+  },
+  "Guidewire": {
     "jobs": [],
-    "checked_at": 1798036595.5184383,
+    "checked_at": 1798056852.8630936,
+    "consecutive_failures": 1
+  },
+  "NXP Semiconductors::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798056856.7119992,
     "consecutive_failures": 1
   },
   "Biotronik": {
     "jobs": [],
-    "checked_at": 1798036601.0483727,
+    "checked_at": 1798056858.091779,
+    "consecutive_failures": 1
+  },
+  "Bruker": {
+    "jobs": [],
+    "checked_at": 1798056858.2959294,
+    "consecutive_failures": 1
+  },
+  "Laya Healthcare::friend_nonlive_batch10_v1": {
+    "jobs": [],
+    "checked_at": 1798056858.3513377,
+    "consecutive_failures": 1
+  },
+  "Smurfit Westrock": {
+    "jobs": [],
+    "checked_at": 1798056860.3801963,
+    "consecutive_failures": 1
+  },
+  "Deutsche Bank::friend_logic_v1": {
+    "jobs": [],
+    "checked_at": 1798056862.2556365,
+    "consecutive_failures": 1
+  },
+  "Susquehanna International Group (SIG)::friend_nonlive_batch10_v1": {
+    "jobs": [],
+    "checked_at": 1798056862.5196772,
+    "consecutive_failures": 1
+  },
+  "Schneider Electric::targeted_bulk_batch18_v1": {
+    "jobs": [],
+    "checked_at": 1798056893.58576,
+    "consecutive_failures": 1
+  },
+  "Advanced Micro Devices (AMD)::next_recovery_batch7_v1": {
+    "jobs": [],
+    "checked_at": 1798056963.895172,
+    "consecutive_failures": 1
+  },
+  "AXA Ireland::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798056975.430277,
     "consecutive_failures": 1
   }
 }
