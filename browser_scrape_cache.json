@@ -3894,7 +3894,7 @@
         "source": "tiktok_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-26T23:08:58.349442+00:00",
         "posted_age_known": false
       },
@@ -3924,7 +3924,7 @@
         "source": "tiktok_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-26T23:08:58.349442+00:00",
         "posted_age_known": false
       },
@@ -3999,7 +3999,7 @@
         "source": "tiktok_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-26T23:08:58.349442+00:00",
         "posted_age_known": false
       },
@@ -4029,7 +4029,7 @@
         "source": "tiktok_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-26T23:08:58.349442+00:00",
         "posted_age_known": false
       }
@@ -8733,8 +8733,8 @@
   },
   "Bain & Company": {
     "jobs": [],
-    "checked_at": 1798326379.888749,
-    "consecutive_failures": 709
+    "checked_at": 1798338210.8662343,
+    "consecutive_failures": 710
   },
   "Fiserv": {
     "jobs": [
@@ -10817,7 +10817,7 @@
         "source": "siemens_direct_http",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-26T23:08:58.349442+00:00",
         "posted_age_known": false
       },
@@ -36738,24 +36738,30 @@
         "title": "Facilities Technician",
         "location": "Dublin, Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://musgravegroup.com/vacancy/facilities-technician/",
         "source": "batch34-musgrave-alias",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-08-24T11:11:26.698832+00:00",
+        "posted_age_known": false
       },
       {
         "company": "SuperValu / Musgrave",
         "title": "Compliance Support – Branch and Central",
         "location": "Dublin, Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://musgravegroup.com/vacancy/compliance-support-branch-and-central/",
         "source": "batch34-musgrave-alias",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-22T21:03:03.597992+00:00",
+        "posted_age_known": false
       }
     ],
     "checked_at": 1798326272.0803142,
@@ -36850,16 +36856,6 @@
     ],
     "checked_at": 1798326378.5602367,
     "consecutive_failures": 0
-  },
-  "Proofpoint": {
-    "jobs": [],
-    "checked_at": 1798326198.520381,
-    "consecutive_failures": 1
-  },
-  "Irish Distillers (Pernod Ricard)::targeted_direct_batch6_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798326198.04161,
-    "consecutive_failures": 1
   },
   "Northern Trust": {
     "jobs": [
@@ -36985,7 +36981,7 @@
         "source": "workday_detail_verified_ie",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-26T23:08:58.349442+00:00",
         "posted_age_known": true
       },
@@ -37009,310 +37005,9 @@
     "consecutive_failures": 0
   },
   "Medtronic": {
-    "jobs": [
-      {
-        "company": "Medtronic",
-        "title": "Principal Mechanical Engineer (Manufacturing Process) - Surgical",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 4 Days Ago",
-        "posted_days_ago": 4.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Principal-Mechanical-Engineer---Manufacturing-Process---Surgical_R81127-1",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-11-06T17:14:34.545966+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Senior Principal Electrical / Mechatronics Engineer, Capital & Test Systems - Surgical",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 4 Days Ago",
-        "posted_days_ago": 4.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Senior-Principal-Electrical---Mechatronics-Engineer--Capital---Test-Systems---Surgical_R81046-1",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-11-06T17:14:34.545966+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Quality Engineer II",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 4 Days Ago",
-        "posted_days_ago": 4.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Quality-Engineer-II_R84072-1",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-22T15:38:50.990200+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Quality Engineer I",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 4 Days Ago",
-        "posted_days_ago": 4.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Quality-Engineer-I_R84079-1",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-22T15:38:50.990200+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Senior Platform Engineer - ML Ops",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 4 Days Ago",
-        "posted_days_ago": 4.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Senior-Platform-Engineer---ML-Ops_R76077-2",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-09-18T10:15:44.673831+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Principal Platform Engineer - ML Ops",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 4 Days Ago",
-        "posted_days_ago": 4.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Principal-Platform-Engineer---ML-Ops_R76079-1",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-09-18T10:15:44.673831+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Senior Mechanical Design Engineer - CAS RPE",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 5 Days Ago",
-        "posted_days_ago": 5.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Senior-Mechanical-Design-Engineer---CAS-RPE_R79518",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-10-20T12:24:14.710005+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Senior Controls Software Engineer (Robotics & Test Systems) - Surgical",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 5 Days Ago",
-        "posted_days_ago": 5.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Senior-Controls-Software-Engineer--Robotics---Test-Systems----Surgical_R81149",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-11-06T17:14:34.545966+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Principal Product Engineer Robotics Test & Characterisation – Surgical",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 8 Days Ago",
-        "posted_days_ago": 8.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Principal-Product-Engineer-Robotics-Test---Characterisation---Surgical_R81142-1",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-09T18:33:07.595662+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Principal Product Engineer - Robotics Prototyping and Advanced Manufacturing - Surgical",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 8 Days Ago",
-        "posted_days_ago": 8.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Principal-Product-Engineer---Robotics-Prototyping-and-Advanced-Manufacturing---Surgical_R81152",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-09T18:33:07.595662+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Regulatory Affairs Specialist - PVH",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 9 Days Ago",
-        "posted_days_ago": 9.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Regulatory-Affairs-Specialist---PVH_R82797-1",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-18T04:40:40.044790+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Principal Equipment Engineer (Test Systems) - Surgical",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 9 Days Ago",
-        "posted_days_ago": 9.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Principal-Equipment-Engineer--Test-Systems----Surgical_R81130",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-11-06T17:14:34.545966+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Principal Reliability Engineer - Risk Management - Surgical",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 10 Days Ago",
-        "posted_days_ago": 10.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Principal-Reliability-Engineer---Risk-Management---Surgical_R83910-1",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-17T03:38:52.661327+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Business Developer Surgical Robotics",
-        "location": "Dublin, County Dublin, Ireland",
-        "posted_text": "Posted 10 Days Ago",
-        "posted_days_ago": 10.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Dublin-County-Dublin-Ireland/Business-Developer-Surgical-Robotics_R83176-1",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-17T03:38:52.661327+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Principal R&D Engineer (Technical Lead) - Surgical",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 11 Days Ago",
-        "posted_days_ago": 11.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Principal-R-D-Engineer--Technical-Lead----Surgical_R81125-1",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-11-06T17:14:34.545966+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Principal R&D Engineer (AME) - Surgical",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 11 Days Ago",
-        "posted_days_ago": 11.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Principal-R-D-Engineer--AME----Surgical_R81126-2",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-11-06T17:14:34.545966+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Senior Principal Mechanical Engineer, Robotics Capital & Test Systems - Surgical",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 16 Days Ago",
-        "posted_days_ago": 16.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Senior-Principal-Mechanical-Engineer--Robotics-Capital---Test-Systems---Surgical_R81043-2",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-11-06T17:14:34.545966+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Principal Systems Engineer - Robotics Capital & Instrument Performance - Surgical",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 16 Days Ago",
-        "posted_days_ago": 16.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Principal-Systems-Engineer---Robotics-Capital---Instrument-Performance---Surgical_R81151-2",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-11-06T17:14:34.545966+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Senior Software Engineer (Device Managers)",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 16 Days Ago",
-        "posted_days_ago": 16.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Senior-Software-Engineer_R75051-1",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-08-23T14:16:45.026799+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Medtronic",
-        "title": "Principal Test Data & Analytics Engineer - Robotics Charaterization Testing - Surgical",
-        "location": "Galway, County Galway, Ireland",
-        "posted_text": "Posted 17 Days Ago",
-        "posted_days_ago": 17.0,
-        "employment_type": "Unspecified",
-        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Galway-County-Galway-Ireland/Principal-Test-Data---Analytics-Engineer---Robotics-Charaterization-Testing---Surgical_R81150-1",
-        "source": "workday_api",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-09T18:33:07.595662+00:00",
-        "posted_age_known": true
-      }
-    ],
-    "checked_at": 1798298875.5928416,
-    "consecutive_failures": 0
+    "jobs": [],
+    "checked_at": 1798338194.0762203,
+    "consecutive_failures": 1
   },
   "Hewlett Packard Enterprise (HPE)::batch_dedicated_v1": {
     "jobs": [
@@ -37336,396 +37031,18 @@
     "consecutive_failures": 0
   },
   "S&P Global::friend_logic_v1": {
-    "jobs": [
-      {
-        "company": "S&P Global",
-        "title": "Senior Analyst – Telecommunications, Media, Technology and Entertainment, Paris, Frankfurt, Madrid or Dublin",
-        "location": "Dublin, Ireland",
-        "posted_text": "2026-12-23",
-        "posted_days_ago": 3.0,
-        "employment_type": "Full-time",
-        "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Paris-FR/Senior-Analyst---Telecommunications--Media--Technology-and-Entertainment--Paris--Frankfurt-or-Madrid_330734-1",
-        "source": "spglobal_workday_ireland",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-11-06T17:14:34.545966+00:00",
-        "posted_age_known": true
-      }
-    ],
-    "checked_at": 1798313644.2791739,
-    "consecutive_failures": 0
+    "jobs": [],
+    "checked_at": 1798338188.0616019,
+    "consecutive_failures": 1
   },
   "Johnson & Johnson": {
-    "jobs": [
-      {
-        "company": "Johnson & Johnson",
-        "title": "QC Specialist",
-        "location": "Ringaskiddy, Cork, Ireland",
-        "posted_text": "Unknown",
-        "posted_days_ago": 9999.0,
-        "employment_type": "Unspecified",
-        "url": "https://jj.wd5.myworkdayjobs.com/job/Ringaskiddy-Cork-Ireland/QC-Specialist_R-117234",
-        "source": "jnj_workday",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-23T20:16:46.018277+00:00",
-        "posted_age_known": false
-      },
-      {
-        "company": "Johnson & Johnson",
-        "title": "Quality Assurance Director",
-        "location": "Ringaskiddy, Cork, Ireland",
-        "posted_text": "Unknown",
-        "posted_days_ago": 9999.0,
-        "employment_type": "Unspecified",
-        "url": "https://jj.wd5.myworkdayjobs.com/job/Ringaskiddy-Cork-Ireland/Quality-Assurance-Director_R-116510",
-        "source": "jnj_workday",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-23T20:16:46.018277+00:00",
-        "posted_age_known": false
-      },
-      {
-        "company": "Johnson & Johnson",
-        "title": "Pr Eng Process Engineering",
-        "location": "Ringaskiddy, Cork, Ireland",
-        "posted_text": "Unknown",
-        "posted_days_ago": 9999.0,
-        "employment_type": "Unspecified",
-        "url": "https://jj.wd5.myworkdayjobs.com/job/Ringaskiddy-Cork-Ireland/Pr-Eng-Process-Engineering_R-116640",
-        "source": "jnj_workday",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-23T20:16:46.018277+00:00",
-        "posted_age_known": false
-      },
-      {
-        "company": "Johnson & Johnson",
-        "title": "Executive Account Manager",
-        "location": "Galway, Ireland",
-        "posted_text": "Unknown",
-        "posted_days_ago": 9999.0,
-        "employment_type": "Unspecified",
-        "url": "https://jj.wd5.myworkdayjobs.com/job/Galway-Ireland/Executive-Account-Manager_R-115753",
-        "source": "jnj_workday",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-23T20:16:46.018277+00:00",
-        "posted_age_known": false
-      }
-    ],
-    "checked_at": 1798313644.4015973,
-    "consecutive_failures": 0
+    "jobs": [],
+    "checked_at": 1798338184.7898414,
+    "consecutive_failures": 1
   },
   "Refinitiv (LSEG)::targeted_direct_batch35_v1": {
-    "jobs": [
-      {
-        "company": "Refinitiv (LSEG)",
-        "title": "Director, Head of FX Compliance",
-        "location": "London, United Kingdom",
-        "posted_text": "Posted 23 Days Ago",
-        "posted_days_ago": 23.0,
-        "employment_type": "Unspecified",
-        "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/London-United-Kingdom/Director--Head-of-FX-Compliance_R0125270",
-        "source": "batch35-lseg-workday",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-12-07T00:57:26.987678+00:00",
-        "posted_age_known": true
-      },
-      {
-        "company": "Refinitiv (LSEG)",
-        "title": "Senior Analyst - Corporate Actions",
-        "location": "PHL-Taguig City-CitiPlaza",
-        "posted_text": "Posted 30+ Days Ago",
-        "posted_days_ago": 30.0,
-        "employment_type": "Unspecified",
-        "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/PHL-Taguig-City-CitiPlaza/Senior-Analyst---Corporate-Actions_R0124457",
-        "source": "batch35-lseg-workday",
-        "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null,
-        "new_since_last_check": false,
-        "first_seen_at": "2026-10-31T07:57:04.471125+00:00",
-        "posted_age_known": true
-      }
-    ],
-    "checked_at": 1798313655.7734048,
-    "consecutive_failures": 0
-  },
-  "Sky Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
     "jobs": [],
-    "checked_at": 1798326190.1612718,
-    "consecutive_failures": 1
-  },
-  "Red Hat::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798326190.1631105,
-    "consecutive_failures": 1
-  },
-  "Slack::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798326190.1631804,
-    "consecutive_failures": 1
-  },
-  "Kepak Group::targeted_direct_batch7_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798326190.2917368,
-    "consecutive_failures": 1
-  },
-  "SentinelOne": {
-    "jobs": [],
-    "checked_at": 1798326190.3963258,
-    "consecutive_failures": 1
-  },
-  "AerCap::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798326190.6252444,
-    "consecutive_failures": 1
-  },
-  "An Post::targeted_direct_batch76_anpost_rendered_oracle_v1": {
-    "jobs": [],
-    "checked_at": 1798326190.7162302,
-    "consecutive_failures": 1
-  },
-  "Eli Lilly::targeted_direct_batch54_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798326191.1118937,
-    "consecutive_failures": 1
-  },
-  "Texas Instruments::targeted_direct_batch11_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798326191.1374416,
-    "consecutive_failures": 1
-  },
-  "Boehringer Ingelheim::targeted_direct_batch11_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798326191.360728,
-    "consecutive_failures": 1
-  },
-  "Box::targeted_direct_batch10_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798326191.3713515,
-    "consecutive_failures": 1
-  },
-  "Nokia::targeted_direct_batch11_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798326191.4023921,
-    "consecutive_failures": 1
-  },
-  "Micron Technology::targeted_direct_batch10_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798326191.4534593,
-    "consecutive_failures": 1
-  },
-  "Energia Group::targeted_direct_batch5_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798326191.8507233,
-    "consecutive_failures": 1
-  },
-  "Coloplast::targeted_direct_batch9_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798326191.89012,
-    "consecutive_failures": 1
-  },
-  "GlaxoSmithKline (GSK)::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798326193.7040794,
-    "consecutive_failures": 1
-  },
-  "Cook Medical::targeted_bulk_batch18_v1": {
-    "jobs": [],
-    "checked_at": 1798326193.985584,
-    "consecutive_failures": 1
-  },
-  "DHL Ireland::targeted_direct_batch54_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798326195.2746012,
-    "consecutive_failures": 1
-  },
-  "ICON plc::targeted_direct_batch61_high_yield_v1": {
-    "jobs": [],
-    "checked_at": 1798326196.3552365,
-    "consecutive_failures": 1
-  },
-  "Bord Gáis Energy::targeted_direct_batch6_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798326197.9429274,
-    "consecutive_failures": 1
-  },
-  "CrowdStrike": {
-    "jobs": [],
-    "checked_at": 1798326198.5157676,
-    "consecutive_failures": 1
-  },
-  "Aldi Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798326198.583172,
-    "consecutive_failures": 1
-  },
-  "Goodbody::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798326198.7477875,
-    "consecutive_failures": 1
-  },
-  "Forvis Mazars Ireland": {
-    "jobs": [],
-    "checked_at": 1798326198.9631972,
-    "consecutive_failures": 1
-  },
-  "Baxter International::targeted_zero_deferred_batch13_v1": {
-    "jobs": [],
-    "checked_at": 1798326199.00608,
-    "consecutive_failures": 1
-  },
-  "Morgan Stanley::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798326201.8504012,
-    "consecutive_failures": 1
-  },
-  "Infosys::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798326203.0848732,
-    "consecutive_failures": 1
-  },
-  "Etsy": {
-    "jobs": [],
-    "checked_at": 1798326203.3723736,
-    "consecutive_failures": 1
-  },
-  "HCLTech::targeted_direct_batch63_stuck25_v1": {
-    "jobs": [],
-    "checked_at": 1798326203.7769244,
-    "consecutive_failures": 1
-  },
-  "Aon::targeted_direct_batch50_v1": {
-    "jobs": [],
-    "checked_at": 1798326204.299648,
-    "consecutive_failures": 1
-  },
-  "Waters Corporation::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798326205.3105454,
-    "consecutive_failures": 1
-  },
-  "HP (Hewlett-Packard)::friend_next4_v1": {
-    "jobs": [],
-    "checked_at": 1798326205.7482967,
-    "consecutive_failures": 1
-  },
-  "Heineken Ireland::friend_next4_v1": {
-    "jobs": [],
-    "checked_at": 1798326206.1067555,
-    "consecutive_failures": 1
-  },
-  "Aiven": {
-    "jobs": [],
-    "checked_at": 1798326206.1483445,
-    "consecutive_failures": 1
-  },
-  "Jazz Pharmaceuticals": {
-    "jobs": [],
-    "checked_at": 1798326208.7858782,
-    "consecutive_failures": 1
-  },
-  "Alkermes": {
-    "jobs": [],
-    "checked_at": 1798326210.7610145,
-    "consecutive_failures": 1
-  },
-  "Visa::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798326212.742097,
-    "consecutive_failures": 1
-  },
-  "Revvity (PerkinElmer)::zero_only_batch20_v1": {
-    "jobs": [],
-    "checked_at": 1798326214.2014186,
-    "consecutive_failures": 1
-  },
-  "Agilent Technologies::friend_workday_return_v2": {
-    "jobs": [],
-    "checked_at": 1798326215.4173415,
-    "consecutive_failures": 1
-  },
-  "Macquarie Group::targeted_direct_batch50_v1": {
-    "jobs": [],
-    "checked_at": 1798326215.8179882,
-    "consecutive_failures": 1
-  },
-  "Viatris": {
-    "jobs": [],
-    "checked_at": 1798326217.0447042,
-    "consecutive_failures": 1
-  },
-  "Oliver Wyman": {
-    "jobs": [],
-    "checked_at": 1798326217.7933478,
-    "consecutive_failures": 1
-  },
-  "Haleon::targeted_direct_batch81_haleon_union_v1": {
-    "jobs": [],
-    "checked_at": 1798326218.2773855,
-    "consecutive_failures": 1
-  },
-  "Regeneron::targeted_zero_deferred_batch13_v1": {
-    "jobs": [],
-    "checked_at": 1798326218.3062217,
-    "consecutive_failures": 1
-  },
-  "Merit Medical::workday_dedicated_v1": {
-    "jobs": [],
-    "checked_at": 1798326219.034744,
-    "consecutive_failures": 1
-  },
-  "JPMorgan Chase": {
-    "jobs": [],
-    "checked_at": 1798326219.677851,
-    "consecutive_failures": 1
-  },
-  "Morningstar::targeted_direct_batch35_v1": {
-    "jobs": [],
-    "checked_at": 1798326221.567271,
-    "consecutive_failures": 1
-  },
-  "Edwards Lifesciences": {
-    "jobs": [],
-    "checked_at": 1798326222.037954,
-    "consecutive_failures": 1
-  },
-  "ResMed::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798326223.4512646,
-    "consecutive_failures": 1
-  },
-  "Roche::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798326223.536134,
-    "consecutive_failures": 1
-  },
-  "VMware (Broadcom)::zero_only_batch20_v1": {
-    "jobs": [],
-    "checked_at": 1798326238.5001328,
-    "consecutive_failures": 1
-  },
-  "DocuSign::large_nonlive_batch8_v2": {
-    "jobs": [],
-    "checked_at": 1798326243.828056,
-    "consecutive_failures": 1
-  },
-  "Boston Consulting Group (BCG)": {
-    "jobs": [],
-    "checked_at": 1798326249.7801316,
-    "consecutive_failures": 1
-  },
-  "NXP Semiconductors::zero_only_batch20_v1": {
-    "jobs": [],
-    "checked_at": 1798326251.466228,
+    "checked_at": 1798338206.8069377,
     "consecutive_failures": 1
   },
   "ABP Food Group::targeted_direct_batch9_bulk_v1": {
@@ -38229,99 +37546,502 @@
     "checked_at": 1798326253.479199,
     "consecutive_failures": 0
   },
-  "Schneider Electric::targeted_bulk_batch18_v1": {
+  "Red Hat::targeted_direct_batch81_multi7_cache_lock_v1": {
     "jobs": [],
-    "checked_at": 1798326276.9220908,
+    "checked_at": 1798338184.486,
+    "consecutive_failures": 1
+  },
+  "Slack::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798338184.4860375,
+    "consecutive_failures": 1
+  },
+  "Sky Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798338184.4870365,
+    "consecutive_failures": 1
+  },
+  "SentinelOne": {
+    "jobs": [],
+    "checked_at": 1798338184.6874568,
+    "consecutive_failures": 1
+  },
+  "Kepak Group::targeted_direct_batch7_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798338184.690311,
+    "consecutive_failures": 1
+  },
+  "Micron Technology::targeted_direct_batch10_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798338185.0008204,
+    "consecutive_failures": 1
+  },
+  "AerCap::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798338185.2159698,
+    "consecutive_failures": 1
+  },
+  "Energia Group::targeted_direct_batch5_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798338185.423474,
+    "consecutive_failures": 1
+  },
+  "An Post::targeted_direct_batch76_anpost_rendered_oracle_v1": {
+    "jobs": [],
+    "checked_at": 1798338185.4772875,
+    "consecutive_failures": 1
+  },
+  "Aldi Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798338185.5029972,
+    "consecutive_failures": 1
+  },
+  "Texas Instruments::targeted_direct_batch11_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798338185.6314068,
+    "consecutive_failures": 1
+  },
+  "Eli Lilly::targeted_direct_batch54_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798338185.6871755,
+    "consecutive_failures": 1
+  },
+  "Forvis Mazars Ireland": {
+    "jobs": [],
+    "checked_at": 1798338185.8074462,
+    "consecutive_failures": 1
+  },
+  "ICON plc::targeted_direct_batch61_high_yield_v1": {
+    "jobs": [],
+    "checked_at": 1798338185.8154655,
+    "consecutive_failures": 1
+  },
+  "GlaxoSmithKline (GSK)::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798338185.874881,
+    "consecutive_failures": 1
+  },
+  "Box::targeted_direct_batch10_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798338185.9029706,
+    "consecutive_failures": 1
+  },
+  "Nokia::targeted_direct_batch11_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798338185.9594512,
+    "consecutive_failures": 1
+  },
+  "Goodbody::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798338186.129551,
+    "consecutive_failures": 1
+  },
+  "Boehringer Ingelheim::targeted_direct_batch11_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798338186.1560607,
+    "consecutive_failures": 1
+  },
+  "Cook Medical::targeted_bulk_batch18_v1": {
+    "jobs": [],
+    "checked_at": 1798338186.4209664,
+    "consecutive_failures": 1
+  },
+  "Morgan Stanley::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798338186.4413424,
+    "consecutive_failures": 1
+  },
+  "Aon::targeted_direct_batch50_v1": {
+    "jobs": [],
+    "checked_at": 1798338186.4946246,
+    "consecutive_failures": 1
+  },
+  "Waters Corporation::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798338186.8322392,
+    "consecutive_failures": 1
+  },
+  "Infosys::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798338187.0420797,
+    "consecutive_failures": 1
+  },
+  "Coloplast::targeted_direct_batch9_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798338187.119159,
+    "consecutive_failures": 1
+  },
+  "HP (Hewlett-Packard)::friend_next4_v1": {
+    "jobs": [],
+    "checked_at": 1798338187.3807423,
+    "consecutive_failures": 1
+  },
+  "Jazz Pharmaceuticals": {
+    "jobs": [],
+    "checked_at": 1798338187.4654918,
+    "consecutive_failures": 1
+  },
+  "Aiven": {
+    "jobs": [],
+    "checked_at": 1798338187.4778683,
+    "consecutive_failures": 1
+  },
+  "HCLTech::targeted_direct_batch63_stuck25_v1": {
+    "jobs": [],
+    "checked_at": 1798338187.9543395,
+    "consecutive_failures": 1
+  },
+  "Visa::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798338188.3192089,
     "consecutive_failures": 1
   },
   "IQVIA::ireland_dedicated_v1": {
     "jobs": [],
-    "checked_at": 1798326284.1457784,
+    "checked_at": 1798338188.604422,
     "consecutive_failures": 1
   },
-  "Abbott::friend_logic_v1": {
+  "DHL Ireland::targeted_direct_batch54_multi_v1": {
     "jobs": [],
-    "checked_at": 1798326304.5860844,
+    "checked_at": 1798338188.630844,
+    "consecutive_failures": 1
+  },
+  "Heineken Ireland::friend_next4_v1": {
+    "jobs": [],
+    "checked_at": 1798338188.6958728,
+    "consecutive_failures": 1
+  },
+  "Proofpoint": {
+    "jobs": [
+      {
+        "company": "Proofpoint",
+        "title": "Software Engineer - Golang",
+        "location": "Cork, Ireland",
+        "posted_text": "Posted 10 Days Ago",
+        "posted_days_ago": 10.0,
+        "employment_type": "Unspecified",
+        "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Cork-Ireland/Software-Engineer---Golang_R15160",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-17T17:03:34.362157+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Proofpoint",
+        "title": "Software Engineer",
+        "location": "Cork, Ireland",
+        "posted_text": "Posted 10 Days Ago",
+        "posted_days_ago": 10.0,
+        "employment_type": "Unspecified",
+        "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Cork-Ireland/Software-Engineer_R15161",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-17T17:03:34.362157+00:00",
+        "posted_age_known": true
+      }
+    ],
+    "checked_at": 1798338188.9229047,
+    "consecutive_failures": 0
+  },
+  "CrowdStrike": {
+    "jobs": [
+      {
+        "company": "CrowdStrike",
+        "title": "Sr. Software Engineer - Risk Platform (Hybrid, Dublin)",
+        "location": "Ireland - Dublin",
+        "posted_text": "Posted 3 Days Ago",
+        "posted_days_ago": 3.0,
+        "employment_type": "Unspecified",
+        "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Ireland---Dublin/Sr-Engineer---Risk-Platform--Remote--IRE-_R30346",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-19T06:22:36.106866+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "CrowdStrike",
+        "title": "Software Engineer III, Cloud (Dublin, Hybrid)",
+        "location": "Ireland - Remote",
+        "posted_text": "Posted 4 Days Ago",
+        "posted_days_ago": 4.0,
+        "employment_type": "Unspecified",
+        "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Ireland---Remote/Software-Engineer-II--Cloud---Dublin--Hybrid-_R30730",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-11-02T08:30:12.624967+00:00",
+        "posted_age_known": true
+      }
+    ],
+    "checked_at": 1798338188.968995,
+    "consecutive_failures": 0
+  },
+  "Macquarie Group::targeted_direct_batch50_v1": {
+    "jobs": [],
+    "checked_at": 1798338189.1834445,
+    "consecutive_failures": 1
+  },
+  "Etsy": {
+    "jobs": [
+      {
+        "company": "Etsy",
+        "title": "Fraud Investigator",
+        "location": "Dublin, Ireland",
+        "posted_text": "Posted 5 Days Ago",
+        "posted_days_ago": 5.0,
+        "employment_type": "Unspecified",
+        "url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Dublin-Ireland/Fraud-Investigator_JR6075-1",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-18T20:55:12.650845+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Etsy",
+        "title": "Senior Machine Learning Infrastructure Engineer, Search Systems",
+        "location": "Dublin, Ireland",
+        "posted_text": "Posted 30+ Days Ago",
+        "posted_days_ago": 30.0,
+        "employment_type": "Unspecified",
+        "url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Dublin-Ireland/Senior-Software-Engineer-I--Machine-Learning--Search-Systems_JR5970-1",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-02T23:58:12.584712+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Etsy",
+        "title": "Senior Machine Learning Engineer I,  Search Ads",
+        "location": "Dublin, Ireland",
+        "posted_text": "Posted 30+ Days Ago",
+        "posted_days_ago": 30.0,
+        "employment_type": "Unspecified",
+        "url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Dublin-Ireland/Data-Scientist-IC31_JR5906-1",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-09-17T17:35:58.148507+00:00",
+        "posted_age_known": true
+      },
+      {
+        "company": "Etsy",
+        "title": "Investigator, Operational Excellence",
+        "location": "Dublin, Ireland",
+        "posted_text": "Posted 30+ Days Ago",
+        "posted_days_ago": 30.0,
+        "employment_type": "Unspecified",
+        "url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Dublin-Ireland/Investigator--Operational-Excellence_JR6039-1",
+        "source": "workday_api",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-11-20T00:01:52.227396+00:00",
+        "posted_age_known": true
+      }
+    ],
+    "checked_at": 1798338189.22304,
+    "consecutive_failures": 0
+  },
+  "Oliver Wyman": {
+    "jobs": [],
+    "checked_at": 1798338190.6957407,
     "consecutive_failures": 1
   },
   "Stryker::targeted_zero_deferred_batch13_v1": {
     "jobs": [],
-    "checked_at": 1798326325.6672478,
+    "checked_at": 1798338191.1007974,
+    "consecutive_failures": 1
+  },
+  "JPMorgan Chase": {
+    "jobs": [],
+    "checked_at": 1798338191.106262,
     "consecutive_failures": 1
   },
   "Intel::friend_logic_v1": {
     "jobs": [],
-    "checked_at": 1798326329.6419065,
+    "checked_at": 1798338191.1153855,
     "consecutive_failures": 1
   },
-  "Bank of Ireland": {
+  "Baxter International::targeted_zero_deferred_batch13_v1": {
     "jobs": [],
-    "checked_at": 1798326344.3303666,
+    "checked_at": 1798338191.117821,
+    "consecutive_failures": 1
+  },
+  "Abbott::friend_logic_v1": {
+    "jobs": [],
+    "checked_at": 1798338191.1359766,
+    "consecutive_failures": 1
+  },
+  "Alkermes": {
+    "jobs": [],
+    "checked_at": 1798338191.5303836,
+    "consecutive_failures": 1
+  },
+  "Irish Distillers (Pernod Ricard)::targeted_direct_batch6_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798338192.0471644,
+    "consecutive_failures": 1
+  },
+  "Viatris": {
+    "jobs": [],
+    "checked_at": 1798338194.0189042,
+    "consecutive_failures": 1
+  },
+  "Regeneron::targeted_zero_deferred_batch13_v1": {
+    "jobs": [],
+    "checked_at": 1798338194.0994425,
+    "consecutive_failures": 1
+  },
+  "Bord Gáis Energy::targeted_direct_batch6_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798338194.2553196,
     "consecutive_failures": 1
   },
   "Central Bank of Ireland": {
     "jobs": [],
-    "checked_at": 1798326346.9792516,
+    "checked_at": 1798338196.094313,
     "consecutive_failures": 1
   },
-  "ING": {
+  "Roche::targeted_zero_deferred_batch17_v1": {
     "jobs": [],
-    "checked_at": 1798326349.2818763,
+    "checked_at": 1798338196.1696975,
+    "consecutive_failures": 1
+  },
+  "ResMed::targeted_zero_deferred_batch17_v1": {
+    "jobs": [],
+    "checked_at": 1798338196.3924286,
+    "consecutive_failures": 1
+  },
+  "Bank of Ireland": {
+    "jobs": [],
+    "checked_at": 1798338198.1938148,
     "consecutive_failures": 1
   },
   "Deutsche Bank::friend_logic_v1": {
     "jobs": [],
-    "checked_at": 1798326350.1052372,
+    "checked_at": 1798338198.5247455,
     "consecutive_failures": 1
   },
-  "AXA Ireland::zero_only_batch20_v1": {
+  "Agilent Technologies::friend_workday_return_v2": {
     "jobs": [],
-    "checked_at": 1798326355.5218341,
+    "checked_at": 1798338199.1476529,
     "consecutive_failures": 1
   },
-  "Laya Healthcare::friend_nonlive_batch10_v1": {
+  "Haleon::targeted_direct_batch81_haleon_union_v1": {
     "jobs": [],
-    "checked_at": 1798326362.063432,
+    "checked_at": 1798338200.6778867,
     "consecutive_failures": 1
   },
-  "Advanced Micro Devices (AMD)::next_recovery_batch7_v1": {
+  "DocuSign::large_nonlive_batch8_v2": {
     "jobs": [],
-    "checked_at": 1798326362.902598,
+    "checked_at": 1798338202.1926315,
     "consecutive_failures": 1
   },
-  "Susquehanna International Group (SIG)::friend_nonlive_batch10_v1": {
+  "ING": {
     "jobs": [],
-    "checked_at": 1798326365.8120112,
-    "consecutive_failures": 1
-  },
-  "Illumina": {
-    "jobs": [],
-    "checked_at": 1798326371.2203166,
-    "consecutive_failures": 1
-  },
-  "Guidewire": {
-    "jobs": [],
-    "checked_at": 1798326371.5278294,
+    "checked_at": 1798338202.3241959,
     "consecutive_failures": 1
   },
   "SAP": {
     "jobs": [],
-    "checked_at": 1798326371.7498,
+    "checked_at": 1798338204.6548765,
+    "consecutive_failures": 1
+  },
+  "VMware (Broadcom)::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798338204.7157576,
+    "consecutive_failures": 1
+  },
+  "Boston Consulting Group (BCG)": {
+    "jobs": [],
+    "checked_at": 1798338204.8769674,
+    "consecutive_failures": 1
+  },
+  "Illumina": {
+    "jobs": [],
+    "checked_at": 1798338206.8508863,
+    "consecutive_failures": 1
+  },
+  "Morningstar::targeted_direct_batch35_v1": {
+    "jobs": [],
+    "checked_at": 1798338206.888935,
+    "consecutive_failures": 1
+  },
+  "Guidewire": {
+    "jobs": [],
+    "checked_at": 1798338207.004476,
+    "consecutive_failures": 1
+  },
+  "Merit Medical::workday_dedicated_v1": {
+    "jobs": [],
+    "checked_at": 1798338207.3533845,
+    "consecutive_failures": 1
+  },
+  "Revvity (PerkinElmer)::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798338207.4648144,
+    "consecutive_failures": 1
+  },
+  "Edwards Lifesciences": {
+    "jobs": [],
+    "checked_at": 1798338207.8132687,
     "consecutive_failures": 1
   },
   "Bruker": {
     "jobs": [],
-    "checked_at": 1798326377.2974808,
+    "checked_at": 1798338209.2697284,
     "consecutive_failures": 1
   },
   "Biotronik": {
     "jobs": [],
-    "checked_at": 1798326379.4809964,
+    "checked_at": 1798338210.5996985,
     "consecutive_failures": 1
   },
   "Smurfit Westrock": {
     "jobs": [],
-    "checked_at": 1798326383.146396,
+    "checked_at": 1798338213.5835474,
+    "consecutive_failures": 1
+  },
+  "NXP Semiconductors::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798338217.4344883,
+    "consecutive_failures": 1
+  },
+  "Susquehanna International Group (SIG)::friend_nonlive_batch10_v1": {
+    "jobs": [],
+    "checked_at": 1798338220.5850594,
+    "consecutive_failures": 1
+  },
+  "Laya Healthcare::friend_nonlive_batch10_v1": {
+    "jobs": [],
+    "checked_at": 1798338220.938465,
+    "consecutive_failures": 1
+  },
+  "Schneider Electric::targeted_bulk_batch18_v1": {
+    "jobs": [],
+    "checked_at": 1798338254.5501227,
+    "consecutive_failures": 1
+  },
+  "Advanced Micro Devices (AMD)::next_recovery_batch7_v1": {
+    "jobs": [],
+    "checked_at": 1798338325.4297187,
+    "consecutive_failures": 1
+  },
+  "AXA Ireland::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798338338.2689092,
     "consecutive_failures": 1
   }
 }
