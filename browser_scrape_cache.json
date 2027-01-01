@@ -4065,7 +4065,7 @@
         "source": "boston_scientific_successfactors",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-31T19:01:49.495916+00:00",
         "posted_age_known": false
       },
@@ -6138,7 +6138,7 @@
         "source": "johnson_controls_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-31T19:01:49.495916+00:00",
         "posted_age_known": false
       },
@@ -6795,7 +6795,7 @@
         "source": "ge_healthcare_browser",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-31T19:01:49.495916+00:00",
         "posted_age_known": false
       },
@@ -7866,8 +7866,8 @@
   },
   "Bain & Company": {
     "jobs": [],
-    "checked_at": 1798743645.3465931,
-    "consecutive_failures": 727
+    "checked_at": 1798761596.009218,
+    "consecutive_failures": 728
   },
   "Fiserv": {
     "jobs": [
@@ -9875,7 +9875,7 @@
         "source": "siemens_direct_http",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-31T19:01:49.495916+00:00",
         "posted_age_known": false
       },
@@ -9890,7 +9890,7 @@
         "source": "siemens_direct_http",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-31T19:01:49.495916+00:00",
         "posted_age_known": false
       },
@@ -10862,7 +10862,7 @@
         "source": "vhi_friend_reference",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-31T19:01:49.495916+00:00",
         "posted_age_known": false
       },
@@ -22741,7 +22741,7 @@
         "source": "dexcom_rendered_attempt2",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-31T19:01:49.495916+00:00",
         "posted_age_known": false
       },
@@ -22756,7 +22756,7 @@
         "source": "dexcom_rendered_attempt2",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-31T19:01:49.495916+00:00",
         "posted_age_known": false
       },
@@ -32407,7 +32407,7 @@
         "source": "dxc_batch20_rendered",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2026-12-31T19:01:49.495916+00:00",
         "posted_age_known": false
       },
@@ -35785,468 +35785,484 @@
         "title": "Health & Safety Data and Reporting Analyst",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/health-safety-data-and-reporting-analy-514d3",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-30T17:46:31.979028+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "R&D Project Manager",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/rd-project-manager-44ef34",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-18T10:55:42.745054+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Cleaning Operative",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/cleaning-operative-c0a2b",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-16T17:43:25.371935+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Senior Reward Analyst",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/senior-reward-analyst-2596f",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-14T17:24:56.511079+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Senior Administrator",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/quality-administrator-f0492",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-14T17:24:56.511079+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "General Operatives",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/general-operatives-e3f92",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-08T20:20:14.264562+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Executive Assistant",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/executive-assistant-1104b",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-09T18:33:07.595662+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "General Operative",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/general-operative-5278e",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-05T04:22:09.245483+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Maintenance Welder",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/maintenance-welder-4dc6a6",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-04T07:31:17.705303+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Maintenance Technician",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/maintenance-technician-0e35e",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-04T07:31:17.705303+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Learning & Development Manager",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/learning-development-manager-f39f0",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-11-24T21:08:30.788956+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Communication & Engagement Manager",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/communication-engagement-manager-aa4328",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-11-21T02:57:43.837958+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Maintenance Technician (Mechanical)",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/maintenance-technician-mechanical-d1fa59",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-11-20T14:03:08.545178+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Maintenance Engineer",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/maintenance-engineer-6d090",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-11-21T02:57:43.837958+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Packaging Administrator",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/packaging-administrator-831152",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-11-12T17:02:42.751658+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "General Operative",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/general-operative-fixed-term-9b0e7",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-11-11T19:03:34.550369+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Health & Safety Officer",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/health-safety-officer-8d10c",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-11-09T21:16:20.469034+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Planning Coordinator",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/planning-coordinator-6a6569",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-29T21:13:34.175779+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Night Cleaner",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/night-cleaner-2678e",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-28T14:26:54.570749+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Hygiene Manager - Night Team",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/hygiene-manager-293b4",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-28T14:26:54.570749+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Environmental Administrator",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/environmental-administrator-44933",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-16T18:58:49.375556+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Site Maintenance",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/general-maintenance-operative-5553e",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-14T21:04:29.079137+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Shift Electrical Technician",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/shift-electrical-technician-78e187",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-14T21:04:29.079137+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Overhall Engineer/Mechanical Fitter",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/overhall-engineerfitter-ceb57",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-14T21:04:29.079137+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Lairage Attendant/Animal Welfare Officer",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/lairage-attendantanimal-welfare-officer-1ce27",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-05T12:50:59.485072+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Forklift Driver",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/forklift-driver-ebd6f",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-10-02T15:43:07.378379+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Quality Compliance Coordinator",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/quality-compliance-coordinator-4bc15",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-09-28T14:30:05.676564+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Graduates - Early Careers Graduate Programme",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/graduates-early-careers-graduate-progr-bc795",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-09-25T14:57:32.363737+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Abattoir Production Operative",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/abattoir-production-operative-3cf39",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-09-03T17:20:24.574453+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "IT Manager",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/it-manager-13d7a",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-11-06T17:14:34.545966+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "General Operative",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/general-operative-ee181",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-08-28T15:36:59.415406+00:00",
+        "posted_age_known": false
       },
       {
         "company": "ABP Food Group",
         "title": "Skilled Meat Deboner - Boning Hall Operative",
         "location": "Republic of Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://api.occupop.com/shared/job/skilled-meat-deboner-boning-hall-opera-aee4c",
         "source": "abp_ireland_rendered",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-09-15T17:03:18.914057+00:00",
+        "posted_age_known": false
       }
     ],
     "checked_at": 1798743516.8174708,
     "consecutive_failures": 0
-  },
-  "Etsy": {
-    "jobs": [],
-    "checked_at": 1798743464.2156093,
-    "consecutive_failures": 1
-  },
-  "Sky Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798743455.079013,
-    "consecutive_failures": 1
-  },
-  "Red Hat::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798743455.0799608,
-    "consecutive_failures": 1
-  },
-  "Slack::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798743455.0802596,
-    "consecutive_failures": 1
-  },
-  "Kepak Group::targeted_direct_batch7_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798743455.3221347,
-    "consecutive_failures": 1
-  },
-  "SentinelOne": {
-    "jobs": [],
-    "checked_at": 1798743455.3239932,
-    "consecutive_failures": 1
-  },
-  "AerCap::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798743455.4416482,
-    "consecutive_failures": 1
-  },
-  "Micron Technology::targeted_direct_batch10_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798743455.7413967,
-    "consecutive_failures": 1
-  },
-  "Texas Instruments::targeted_direct_batch11_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798743455.8311117,
-    "consecutive_failures": 1
-  },
-  "An Post::targeted_direct_batch76_anpost_rendered_oracle_v1": {
-    "jobs": [],
-    "checked_at": 1798743456.1095634,
-    "consecutive_failures": 1
-  },
-  "Eli Lilly::targeted_direct_batch54_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798743456.2255502,
-    "consecutive_failures": 1
-  },
-  "GlaxoSmithKline (GSK)::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798743456.7312264,
-    "consecutive_failures": 1
-  },
-  "Nokia::targeted_direct_batch11_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798743456.7639318,
-    "consecutive_failures": 1
-  },
-  "Box::targeted_direct_batch10_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798743456.8348167,
-    "consecutive_failures": 1
-  },
-  "Boehringer Ingelheim::targeted_direct_batch11_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798743457.052475,
-    "consecutive_failures": 1
-  },
-  "Energia Group::targeted_direct_batch5_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798743457.2929282,
-    "consecutive_failures": 1
   },
   "CrowdStrike": {
     "jobs": [
@@ -36334,11 +36350,6 @@
     ],
     "checked_at": 1798743457.68056,
     "consecutive_failures": 0
-  },
-  "Cook Medical::targeted_bulk_batch18_v1": {
-    "jobs": [],
-    "checked_at": 1798743457.695437,
-    "consecutive_failures": 1
   },
   "LinkedIn::targeted_direct_batch54_multi_v1": {
     "jobs": [
@@ -36586,51 +36597,6 @@
     "checked_at": 1798743458.0138369,
     "consecutive_failures": 0
   },
-  "Coloplast::targeted_direct_batch9_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798743458.0405085,
-    "consecutive_failures": 1
-  },
-  "Barclays::targeted_direct_batch48_v1": {
-    "jobs": [],
-    "checked_at": 1798743458.9958596,
-    "consecutive_failures": 1
-  },
-  "ICON plc::targeted_direct_batch61_high_yield_v1": {
-    "jobs": [],
-    "checked_at": 1798743462.3901148,
-    "consecutive_failures": 1
-  },
-  "DHL Ireland::targeted_direct_batch54_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798743462.4999084,
-    "consecutive_failures": 1
-  },
-  "Irish Distillers (Pernod Ricard)::targeted_direct_batch6_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798743463.4005108,
-    "consecutive_failures": 1
-  },
-  "Goodbody::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798743463.769072,
-    "consecutive_failures": 1
-  },
-  "Bord Gáis Energy::targeted_direct_batch6_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798743464.1250446,
-    "consecutive_failures": 1
-  },
-  "Aldi Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798743464.1251626,
-    "consecutive_failures": 1
-  },
-  "Baxter International::targeted_zero_deferred_batch13_v1": {
-    "jobs": [],
-    "checked_at": 1798743464.475115,
-    "consecutive_failures": 1
-  },
   "Johnson & Johnson": {
     "jobs": [
       {
@@ -36666,151 +36632,6 @@
     ],
     "checked_at": 1798743464.9574986,
     "consecutive_failures": 0
-  },
-  "Forvis Mazars Ireland": {
-    "jobs": [],
-    "checked_at": 1798743465.154038,
-    "consecutive_failures": 1
-  },
-  "Aon::targeted_direct_batch50_v1": {
-    "jobs": [],
-    "checked_at": 1798743465.5266087,
-    "consecutive_failures": 1
-  },
-  "Morgan Stanley::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798743465.600364,
-    "consecutive_failures": 1
-  },
-  "Infosys::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798743468.0252235,
-    "consecutive_failures": 1
-  },
-  "Waters Corporation::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798743468.3610096,
-    "consecutive_failures": 1
-  },
-  "HCLTech::targeted_direct_batch63_stuck25_v1": {
-    "jobs": [],
-    "checked_at": 1798743469.2164488,
-    "consecutive_failures": 1
-  },
-  "HP (Hewlett-Packard)::friend_next4_v1": {
-    "jobs": [],
-    "checked_at": 1798743470.224374,
-    "consecutive_failures": 1
-  },
-  "Heineken Ireland::friend_next4_v1": {
-    "jobs": [],
-    "checked_at": 1798743470.5830767,
-    "consecutive_failures": 1
-  },
-  "Aiven": {
-    "jobs": [],
-    "checked_at": 1798743471.4224808,
-    "consecutive_failures": 1
-  },
-  "Jazz Pharmaceuticals": {
-    "jobs": [],
-    "checked_at": 1798743475.8474097,
-    "consecutive_failures": 1
-  },
-  "Alkermes": {
-    "jobs": [],
-    "checked_at": 1798743476.0133233,
-    "consecutive_failures": 1
-  },
-  "Revvity (PerkinElmer)::zero_only_batch20_v1": {
-    "jobs": [],
-    "checked_at": 1798743479.459619,
-    "consecutive_failures": 1
-  },
-  "S&P Global::friend_logic_v1": {
-    "jobs": [],
-    "checked_at": 1798743479.8442156,
-    "consecutive_failures": 1
-  },
-  "Visa::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798743480.0971575,
-    "consecutive_failures": 1
-  },
-  "Agilent Technologies::friend_workday_return_v2": {
-    "jobs": [],
-    "checked_at": 1798743480.4439645,
-    "consecutive_failures": 1
-  },
-  "Macquarie Group::targeted_direct_batch50_v1": {
-    "jobs": [],
-    "checked_at": 1798743480.7913418,
-    "consecutive_failures": 1
-  },
-  "Haleon::targeted_direct_batch81_haleon_union_v1": {
-    "jobs": [],
-    "checked_at": 1798743481.539121,
-    "consecutive_failures": 1
-  },
-  "Oliver Wyman": {
-    "jobs": [],
-    "checked_at": 1798743484.5368485,
-    "consecutive_failures": 1
-  },
-  "Zendesk::targeted_bulk_batch18_v1": {
-    "jobs": [],
-    "checked_at": 1798743485.7817824,
-    "consecutive_failures": 1
-  },
-  "Viatris": {
-    "jobs": [],
-    "checked_at": 1798743485.895625,
-    "consecutive_failures": 1
-  },
-  "Merit Medical::workday_dedicated_v1": {
-    "jobs": [],
-    "checked_at": 1798743485.9588735,
-    "consecutive_failures": 1
-  },
-  "Regeneron::targeted_zero_deferred_batch13_v1": {
-    "jobs": [],
-    "checked_at": 1798743486.3517096,
-    "consecutive_failures": 1
-  },
-  "Morningstar::targeted_direct_batch35_v1": {
-    "jobs": [],
-    "checked_at": 1798743486.5037608,
-    "consecutive_failures": 1
-  },
-  "Refinitiv (LSEG)::targeted_direct_batch35_v1": {
-    "jobs": [],
-    "checked_at": 1798743489.3071682,
-    "consecutive_failures": 1
-  },
-  "Roche::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798743489.6645262,
-    "consecutive_failures": 1
-  },
-  "ResMed::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798743491.0415184,
-    "consecutive_failures": 1
-  },
-  "Fiserv::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798743491.529962,
-    "consecutive_failures": 1
-  },
-  "Edwards Lifesciences": {
-    "jobs": [],
-    "checked_at": 1798743491.7412379,
-    "consecutive_failures": 1
-  },
-  "Thermo Fisher Scientific::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798743493.2818058,
-    "consecutive_failures": 1
   },
   "BioMarin": {
     "jobs": [
@@ -36968,26 +36789,6 @@
     "checked_at": 1798743503.6167452,
     "consecutive_failures": 0
   },
-  "DocuSign::large_nonlive_batch8_v2": {
-    "jobs": [],
-    "checked_at": 1798743504.876428,
-    "consecutive_failures": 1
-  },
-  "VMware (Broadcom)::zero_only_batch20_v1": {
-    "jobs": [],
-    "checked_at": 1798743507.4585743,
-    "consecutive_failures": 1
-  },
-  "Boston Consulting Group (BCG)": {
-    "jobs": [],
-    "checked_at": 1798743510.380812,
-    "consecutive_failures": 1
-  },
-  "NXP Semiconductors::zero_only_batch20_v1": {
-    "jobs": [],
-    "checked_at": 1798743524.181799,
-    "consecutive_failures": 1
-  },
   "SuperValu / Musgrave::attempt2_plus_new_v2": {
     "jobs": [
       {
@@ -37010,41 +36811,19 @@
         "title": "Facilities Technician",
         "location": "Dublin, Ireland",
         "posted_text": "Unknown",
-        "posted_days_ago": null,
+        "posted_days_ago": 9999.0,
         "employment_type": "Unspecified",
         "url": "https://musgravegroup.com/vacancy/facilities-technician/",
         "source": "batch34-musgrave-alias",
         "visa_sponsorship": "not_mentioned",
-        "visa_snippet": null
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-08-24T11:11:26.698832+00:00",
+        "posted_age_known": false
       }
     ],
     "checked_at": 1798743535.5326767,
     "consecutive_failures": 0
-  },
-  "Schneider Electric::targeted_bulk_batch18_v1": {
-    "jobs": [],
-    "checked_at": 1798743544.1308854,
-    "consecutive_failures": 1
-  },
-  "IQVIA::ireland_dedicated_v1": {
-    "jobs": [],
-    "checked_at": 1798743550.4518795,
-    "consecutive_failures": 1
-  },
-  "Abbott::friend_logic_v1": {
-    "jobs": [],
-    "checked_at": 1798743569.842918,
-    "consecutive_failures": 1
-  },
-  "Stryker::targeted_zero_deferred_batch13_v1": {
-    "jobs": [],
-    "checked_at": 1798743577.5202026,
-    "consecutive_failures": 1
-  },
-  "Intel::friend_logic_v1": {
-    "jobs": [],
-    "checked_at": 1798743582.1494648,
-    "consecutive_failures": 1
   },
   "Musgrave Group (SuperValu / Centra)::friend_next4_v1": {
     "jobs": [
@@ -37082,74 +36861,399 @@
     "checked_at": 1798743607.245236,
     "consecutive_failures": 0
   },
-  "Bank of Ireland": {
+  "Sky Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
     "jobs": [],
-    "checked_at": 1798743614.1950305,
+    "checked_at": 1798761572.2165837,
     "consecutive_failures": 1
   },
-  "ING": {
+  "Red Hat::targeted_direct_batch81_multi7_cache_lock_v1": {
     "jobs": [],
-    "checked_at": 1798743615.348383,
+    "checked_at": 1798761572.2166154,
+    "consecutive_failures": 1
+  },
+  "Slack::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798761572.2176354,
+    "consecutive_failures": 1
+  },
+  "Kepak Group::targeted_direct_batch7_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798761572.3960915,
+    "consecutive_failures": 1
+  },
+  "SentinelOne": {
+    "jobs": [],
+    "checked_at": 1798761572.4049122,
+    "consecutive_failures": 1
+  },
+  "AerCap::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798761572.850083,
+    "consecutive_failures": 1
+  },
+  "Micron Technology::targeted_direct_batch10_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798761573.0634384,
+    "consecutive_failures": 1
+  },
+  "Energia Group::targeted_direct_batch5_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798761573.1613839,
+    "consecutive_failures": 1
+  },
+  "Aldi Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798761573.1788576,
+    "consecutive_failures": 1
+  },
+  "GlaxoSmithKline (GSK)::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798761573.3049486,
+    "consecutive_failures": 1
+  },
+  "Texas Instruments::targeted_direct_batch11_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798761573.3727694,
+    "consecutive_failures": 1
+  },
+  "An Post::targeted_direct_batch76_anpost_rendered_oracle_v1": {
+    "jobs": [],
+    "checked_at": 1798761573.400932,
+    "consecutive_failures": 1
+  },
+  "Eli Lilly::targeted_direct_batch54_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798761573.4053469,
+    "consecutive_failures": 1
+  },
+  "Forvis Mazars Ireland": {
+    "jobs": [],
+    "checked_at": 1798761573.4763155,
+    "consecutive_failures": 1
+  },
+  "Barclays::targeted_direct_batch48_v1": {
+    "jobs": [],
+    "checked_at": 1798761573.4793577,
+    "consecutive_failures": 1
+  },
+  "Box::targeted_direct_batch10_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798761573.518949,
+    "consecutive_failures": 1
+  },
+  "Nokia::targeted_direct_batch11_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798761573.5682461,
+    "consecutive_failures": 1
+  },
+  "Goodbody::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798761573.926619,
+    "consecutive_failures": 1
+  },
+  "Boehringer Ingelheim::targeted_direct_batch11_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798761573.9772205,
+    "consecutive_failures": 1
+  },
+  "Waters Corporation::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798761574.0889482,
+    "consecutive_failures": 1
+  },
+  "Morgan Stanley::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798761574.092682,
+    "consecutive_failures": 1
+  },
+  "Cook Medical::targeted_bulk_batch18_v1": {
+    "jobs": [],
+    "checked_at": 1798761574.185041,
+    "consecutive_failures": 1
+  },
+  "Aon::targeted_direct_batch50_v1": {
+    "jobs": [],
+    "checked_at": 1798761574.2286482,
+    "consecutive_failures": 1
+  },
+  "Coloplast::targeted_direct_batch9_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798761574.6482263,
+    "consecutive_failures": 1
+  },
+  "Aiven": {
+    "jobs": [],
+    "checked_at": 1798761574.7060711,
+    "consecutive_failures": 1
+  },
+  "Infosys::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798761574.7256236,
+    "consecutive_failures": 1
+  },
+  "Jazz Pharmaceuticals": {
+    "jobs": [],
+    "checked_at": 1798761574.9054177,
+    "consecutive_failures": 1
+  },
+  "HP (Hewlett-Packard)::friend_next4_v1": {
+    "jobs": [],
+    "checked_at": 1798761575.0150642,
+    "consecutive_failures": 1
+  },
+  "S&P Global::friend_logic_v1": {
+    "jobs": [],
+    "checked_at": 1798761575.1604795,
+    "consecutive_failures": 1
+  },
+  "ICON plc::targeted_direct_batch61_high_yield_v1": {
+    "jobs": [],
+    "checked_at": 1798761575.3543055,
+    "consecutive_failures": 1
+  },
+  "Visa::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798761575.4755926,
+    "consecutive_failures": 1
+  },
+  "HCLTech::targeted_direct_batch63_stuck25_v1": {
+    "jobs": [],
+    "checked_at": 1798761575.5471585,
+    "consecutive_failures": 1
+  },
+  "Macquarie Group::targeted_direct_batch50_v1": {
+    "jobs": [],
+    "checked_at": 1798761576.0538752,
+    "consecutive_failures": 1
+  },
+  "DHL Ireland::targeted_direct_batch54_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798761576.239062,
+    "consecutive_failures": 1
+  },
+  "IQVIA::ireland_dedicated_v1": {
+    "jobs": [],
+    "checked_at": 1798761576.41034,
+    "consecutive_failures": 1
+  },
+  "Heineken Ireland::friend_next4_v1": {
+    "jobs": [],
+    "checked_at": 1798761576.7009103,
+    "consecutive_failures": 1
+  },
+  "Oliver Wyman": {
+    "jobs": [],
+    "checked_at": 1798761577.736543,
+    "consecutive_failures": 1
+  },
+  "Stryker::targeted_zero_deferred_batch13_v1": {
+    "jobs": [],
+    "checked_at": 1798761578.8462648,
+    "consecutive_failures": 1
+  },
+  "Etsy": {
+    "jobs": [],
+    "checked_at": 1798761578.860069,
+    "consecutive_failures": 1
+  },
+  "Abbott::friend_logic_v1": {
+    "jobs": [],
+    "checked_at": 1798761578.873721,
+    "consecutive_failures": 1
+  },
+  "Intel::friend_logic_v1": {
+    "jobs": [],
+    "checked_at": 1798761578.8815749,
+    "consecutive_failures": 1
+  },
+  "Zendesk::targeted_bulk_batch18_v1": {
+    "jobs": [],
+    "checked_at": 1798761579.3270962,
+    "consecutive_failures": 1
+  },
+  "Alkermes": {
+    "jobs": [],
+    "checked_at": 1798761579.3389316,
+    "consecutive_failures": 1
+  },
+  "Irish Distillers (Pernod Ricard)::targeted_direct_batch6_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798761579.670269,
+    "consecutive_failures": 1
+  },
+  "Bord Gáis Energy::targeted_direct_batch6_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798761579.8372145,
+    "consecutive_failures": 1
+  },
+  "Viatris": {
+    "jobs": [],
+    "checked_at": 1798761581.3064094,
+    "consecutive_failures": 1
+  },
+  "Regeneron::targeted_zero_deferred_batch13_v1": {
+    "jobs": [],
+    "checked_at": 1798761581.3466766,
+    "consecutive_failures": 1
+  },
+  "Medtronic": {
+    "jobs": [],
+    "checked_at": 1798761581.5629563,
+    "consecutive_failures": 1
+  },
+  "Roche::targeted_zero_deferred_batch17_v1": {
+    "jobs": [],
+    "checked_at": 1798761582.9438095,
+    "consecutive_failures": 1
+  },
+  "Fiserv::targeted_zero_deferred_batch17_v1": {
+    "jobs": [],
+    "checked_at": 1798761583.3467426,
+    "consecutive_failures": 1
+  },
+  "ResMed::targeted_zero_deferred_batch17_v1": {
+    "jobs": [],
+    "checked_at": 1798761583.5147188,
     "consecutive_failures": 1
   },
   "Central Bank of Ireland": {
     "jobs": [],
-    "checked_at": 1798743617.0525591,
+    "checked_at": 1798761583.75554,
     "consecutive_failures": 1
   },
-  "Laya Healthcare::friend_nonlive_batch10_v1": {
+  "Thermo Fisher Scientific::targeted_zero_deferred_batch17_v1": {
     "jobs": [],
-    "checked_at": 1798743617.1360674,
+    "checked_at": 1798761584.370479,
     "consecutive_failures": 1
   },
-  "Susquehanna International Group (SIG)::friend_nonlive_batch10_v1": {
+  "Bank of Ireland": {
     "jobs": [],
-    "checked_at": 1798743618.170598,
+    "checked_at": 1798761585.7499359,
     "consecutive_failures": 1
   },
   "Deutsche Bank::friend_logic_v1": {
     "jobs": [],
-    "checked_at": 1798743619.395136,
+    "checked_at": 1798761586.386823,
     "consecutive_failures": 1
   },
-  "AXA Ireland::zero_only_batch20_v1": {
+  "Agilent Technologies::friend_workday_return_v2": {
     "jobs": [],
-    "checked_at": 1798743620.5238721,
+    "checked_at": 1798761586.7569308,
     "consecutive_failures": 1
   },
-  "Advanced Micro Devices (AMD)::next_recovery_batch7_v1": {
+  "DocuSign::large_nonlive_batch8_v2": {
     "jobs": [],
-    "checked_at": 1798743624.14105,
+    "checked_at": 1798761586.796395,
     "consecutive_failures": 1
   },
-  "Guidewire": {
+  "ING": {
     "jobs": [],
-    "checked_at": 1798743633.9642854,
+    "checked_at": 1798761587.769629,
+    "consecutive_failures": 1
+  },
+  "Haleon::targeted_direct_batch81_haleon_union_v1": {
+    "jobs": [],
+    "checked_at": 1798761589.640172,
+    "consecutive_failures": 1
+  },
+  "Morningstar::targeted_direct_batch35_v1": {
+    "jobs": [],
+    "checked_at": 1798761589.66337,
+    "consecutive_failures": 1
+  },
+  "Edwards Lifesciences": {
+    "jobs": [],
+    "checked_at": 1798761590.6959398,
+    "consecutive_failures": 1
+  },
+  "Baxter International::targeted_zero_deferred_batch13_v1": {
+    "jobs": [],
+    "checked_at": 1798761591.1631126,
+    "consecutive_failures": 1
+  },
+  "Boston Consulting Group (BCG)": {
+    "jobs": [],
+    "checked_at": 1798761591.5136209,
     "consecutive_failures": 1
   },
   "SAP": {
     "jobs": [],
-    "checked_at": 1798743636.371495,
+    "checked_at": 1798761591.7574658,
     "consecutive_failures": 1
   },
   "Illumina": {
     "jobs": [],
-    "checked_at": 1798743638.5659223,
+    "checked_at": 1798761593.056943,
     "consecutive_failures": 1
   },
-  "Bruker": {
+  "Merit Medical::workday_dedicated_v1": {
     "jobs": [],
-    "checked_at": 1798743643.924862,
+    "checked_at": 1798761594.5204673,
+    "consecutive_failures": 1
+  },
+  "Guidewire": {
+    "jobs": [],
+    "checked_at": 1798761594.9187567,
+    "consecutive_failures": 1
+  },
+  "Revvity (PerkinElmer)::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798761595.086854,
     "consecutive_failures": 1
   },
   "Biotronik": {
     "jobs": [],
-    "checked_at": 1798743645.2911108,
+    "checked_at": 1798761596.0667892,
+    "consecutive_failures": 1
+  },
+  "Bruker": {
+    "jobs": [],
+    "checked_at": 1798761596.42577,
+    "consecutive_failures": 1
+  },
+  "Refinitiv (LSEG)::targeted_direct_batch35_v1": {
+    "jobs": [],
+    "checked_at": 1798761596.4984999,
+    "consecutive_failures": 1
+  },
+  "VMware (Broadcom)::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798761600.0939574,
     "consecutive_failures": 1
   },
   "Smurfit Westrock": {
     "jobs": [],
-    "checked_at": 1798743648.625707,
+    "checked_at": 1798761600.3960826,
+    "consecutive_failures": 1
+  },
+  "NXP Semiconductors::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798761606.02926,
+    "consecutive_failures": 1
+  },
+  "Laya Healthcare::friend_nonlive_batch10_v1": {
+    "jobs": [],
+    "checked_at": 1798761608.310507,
+    "consecutive_failures": 1
+  },
+  "Susquehanna International Group (SIG)::friend_nonlive_batch10_v1": {
+    "jobs": [],
+    "checked_at": 1798761608.6294217,
+    "consecutive_failures": 1
+  },
+  "Schneider Electric::targeted_bulk_batch18_v1": {
+    "jobs": [],
+    "checked_at": 1798761641.7291253,
+    "consecutive_failures": 1
+  },
+  "Advanced Micro Devices (AMD)::next_recovery_batch7_v1": {
+    "jobs": [],
+    "checked_at": 1798761713.1550794,
+    "consecutive_failures": 1
+  },
+  "AXA Ireland::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798761725.8831956,
     "consecutive_failures": 1
   }
 }
