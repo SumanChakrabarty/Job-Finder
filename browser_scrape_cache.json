@@ -7650,8 +7650,8 @@
   },
   "Bain & Company": {
     "jobs": [],
-    "checked_at": 1798905398.9388137,
-    "consecutive_failures": 734
+    "checked_at": 1798921699.4341471,
+    "consecutive_failures": 735
   },
   "Fiserv": {
     "jobs": [
@@ -9659,7 +9659,7 @@
         "source": "siemens_direct_http",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2027-01-02T15:57:29.338666+00:00",
         "posted_age_known": false
       },
@@ -22465,7 +22465,7 @@
         "source": "dexcom_rendered_attempt2",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2027-01-02T15:57:29.338666+00:00",
         "posted_age_known": false
       },
@@ -22495,7 +22495,7 @@
         "source": "dexcom_rendered_attempt2",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2027-01-02T15:57:29.338666+00:00",
         "posted_age_known": false
       },
@@ -31832,7 +31832,7 @@
         "source": "dxc_batch20_rendered",
         "visa_sponsorship": "not_mentioned",
         "visa_snippet": null,
-        "new_since_last_check": true,
+        "new_since_last_check": false,
         "first_seen_at": "2027-01-02T15:57:29.338666+00:00",
         "posted_age_known": false
       },
@@ -35076,26 +35076,6 @@
     "checked_at": 1798905332.0105693,
     "consecutive_failures": 0
   },
-  "ABP Food Group::targeted_direct_batch9_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798905230.7452328,
-    "consecutive_failures": 1
-  },
-  "BioMarin": {
-    "jobs": [],
-    "checked_at": 1798905251.1450899,
-    "consecutive_failures": 1
-  },
-  "SuperValu / Musgrave::attempt2_plus_new_v2": {
-    "jobs": [],
-    "checked_at": 1798905234.9231544,
-    "consecutive_failures": 1
-  },
-  "Musgrave Group (SuperValu / Centra)::friend_next4_v1": {
-    "jobs": [],
-    "checked_at": 1798905354.9726744,
-    "consecutive_failures": 1
-  },
   "WuXi Biologics::targeted_direct_batch5_multi_v1": {
     "jobs": [
       {
@@ -35116,11 +35096,6 @@
     ],
     "checked_at": 1798905222.062117,
     "consecutive_failures": 0
-  },
-  "Irish Distillers (Pernod Ricard)::targeted_direct_batch6_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798905227.8308434,
-    "consecutive_failures": 1
   },
   "LinkedIn::targeted_direct_batch54_multi_v1": {
     "jobs": [
@@ -35383,91 +35358,6 @@
     "checked_at": 1798905222.1425414,
     "consecutive_failures": 0
   },
-  "Zendesk::targeted_bulk_batch18_v1": {
-    "jobs": [],
-    "checked_at": 1798905248.39069,
-    "consecutive_failures": 1
-  },
-  "Sky Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798905217.8211946,
-    "consecutive_failures": 1
-  },
-  "Red Hat::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798905217.8231514,
-    "consecutive_failures": 1
-  },
-  "Slack::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798905217.8233004,
-    "consecutive_failures": 1
-  },
-  "SentinelOne": {
-    "jobs": [],
-    "checked_at": 1798905218.0179374,
-    "consecutive_failures": 1
-  },
-  "AerCap::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798905218.2464025,
-    "consecutive_failures": 1
-  },
-  "Texas Instruments::targeted_direct_batch11_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798905218.4235108,
-    "consecutive_failures": 1
-  },
-  "An Post::targeted_direct_batch76_anpost_rendered_oracle_v1": {
-    "jobs": [],
-    "checked_at": 1798905218.580932,
-    "consecutive_failures": 1
-  },
-  "Eli Lilly::targeted_direct_batch54_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798905218.7844198,
-    "consecutive_failures": 1
-  },
-  "Micron Technology::targeted_direct_batch10_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798905219.0176253,
-    "consecutive_failures": 1
-  },
-  "Nokia::targeted_direct_batch11_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798905219.3646693,
-    "consecutive_failures": 1
-  },
-  "Boehringer Ingelheim::targeted_direct_batch11_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798905219.4246786,
-    "consecutive_failures": 1
-  },
-  "GlaxoSmithKline (GSK)::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798905219.4462993,
-    "consecutive_failures": 1
-  },
-  "Energia Group::targeted_direct_batch5_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798905219.8853421,
-    "consecutive_failures": 1
-  },
-  "Cook Medical::targeted_bulk_batch18_v1": {
-    "jobs": [],
-    "checked_at": 1798905219.950814,
-    "consecutive_failures": 1
-  },
-  "Coloplast::targeted_direct_batch9_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798905220.0781238,
-    "consecutive_failures": 1
-  },
-  "Box::targeted_direct_batch10_bulk_v1": {
-    "jobs": [],
-    "checked_at": 1798905220.2130837,
-    "consecutive_failures": 1
-  },
   "CrowdStrike": {
     "jobs": [
       {
@@ -35503,31 +35393,6 @@
     ],
     "checked_at": 1798905220.2306397,
     "consecutive_failures": 0
-  },
-  "Kepak Group::targeted_direct_batch7_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798905221.2957568,
-    "consecutive_failures": 1
-  },
-  "DHL Ireland::targeted_direct_batch54_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798905221.5526054,
-    "consecutive_failures": 1
-  },
-  "Barclays::targeted_direct_batch48_v1": {
-    "jobs": [],
-    "checked_at": 1798905222.2416027,
-    "consecutive_failures": 1
-  },
-  "Johnson & Johnson": {
-    "jobs": [],
-    "checked_at": 1798905222.3550513,
-    "consecutive_failures": 1
-  },
-  "ICON plc::targeted_direct_batch61_high_yield_v1": {
-    "jobs": [],
-    "checked_at": 1798905223.9148517,
-    "consecutive_failures": 1
   },
   "Proofpoint": {
     "jobs": [
@@ -35580,71 +35445,6 @@
     "checked_at": 1798905224.3600185,
     "consecutive_failures": 0
   },
-  "Aon::targeted_direct_batch50_v1": {
-    "jobs": [],
-    "checked_at": 1798905225.1359475,
-    "consecutive_failures": 1
-  },
-  "Goodbody::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798905225.3575664,
-    "consecutive_failures": 1
-  },
-  "Aldi Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798905225.3576317,
-    "consecutive_failures": 1
-  },
-  "Forvis Mazars Ireland": {
-    "jobs": [],
-    "checked_at": 1798905225.6892538,
-    "consecutive_failures": 1
-  },
-  "Morgan Stanley::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798905226.9702334,
-    "consecutive_failures": 1
-  },
-  "Baxter International::targeted_zero_deferred_batch13_v1": {
-    "jobs": [],
-    "checked_at": 1798905227.5140362,
-    "consecutive_failures": 1
-  },
-  "HCLTech::targeted_direct_batch63_stuck25_v1": {
-    "jobs": [],
-    "checked_at": 1798905229.3407013,
-    "consecutive_failures": 1
-  },
-  "Infosys::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798905229.6807828,
-    "consecutive_failures": 1
-  },
-  "Waters Corporation::targeted_direct_batch81_multi7_cache_lock_v1": {
-    "jobs": [],
-    "checked_at": 1798905229.9176466,
-    "consecutive_failures": 1
-  },
-  "HP (Hewlett-Packard)::friend_next4_v1": {
-    "jobs": [],
-    "checked_at": 1798905231.0209024,
-    "consecutive_failures": 1
-  },
-  "Heineken Ireland::friend_next4_v1": {
-    "jobs": [],
-    "checked_at": 1798905231.5970147,
-    "consecutive_failures": 1
-  },
-  "Etsy": {
-    "jobs": [],
-    "checked_at": 1798905232.9169543,
-    "consecutive_failures": 1
-  },
-  "Aiven": {
-    "jobs": [],
-    "checked_at": 1798905233.4343226,
-    "consecutive_failures": 1
-  },
   "Agilent Technologies::friend_workday_return_v2": {
     "jobs": [
       {
@@ -35680,101 +35480,6 @@
     ],
     "checked_at": 1798905236.53633,
     "consecutive_failures": 0
-  },
-  "Jazz Pharmaceuticals": {
-    "jobs": [],
-    "checked_at": 1798905237.1060836,
-    "consecutive_failures": 1
-  },
-  "S&P Global::friend_logic_v1": {
-    "jobs": [],
-    "checked_at": 1798905241.4207883,
-    "consecutive_failures": 1
-  },
-  "Revvity (PerkinElmer)::zero_only_batch20_v1": {
-    "jobs": [],
-    "checked_at": 1798905241.5555243,
-    "consecutive_failures": 1
-  },
-  "Visa::targeted_direct_batch79_multi5_backend_rotation_v1": {
-    "jobs": [],
-    "checked_at": 1798905241.7046149,
-    "consecutive_failures": 1
-  },
-  "Haleon::targeted_direct_batch81_haleon_union_v1": {
-    "jobs": [],
-    "checked_at": 1798905241.7247066,
-    "consecutive_failures": 1
-  },
-  "Macquarie Group::targeted_direct_batch50_v1": {
-    "jobs": [],
-    "checked_at": 1798905244.774949,
-    "consecutive_failures": 1
-  },
-  "Viatris": {
-    "jobs": [],
-    "checked_at": 1798905245.1501014,
-    "consecutive_failures": 1
-  },
-  "Oliver Wyman": {
-    "jobs": [],
-    "checked_at": 1798905245.6052454,
-    "consecutive_failures": 1
-  },
-  "Merit Medical::workday_dedicated_v1": {
-    "jobs": [],
-    "checked_at": 1798905245.9958117,
-    "consecutive_failures": 1
-  },
-  "Regeneron::targeted_zero_deferred_batch13_v1": {
-    "jobs": [],
-    "checked_at": 1798905246.0840702,
-    "consecutive_failures": 1
-  },
-  "Morningstar::targeted_direct_batch35_v1": {
-    "jobs": [],
-    "checked_at": 1798905247.2074158,
-    "consecutive_failures": 1
-  },
-  "Bord Gáis Energy::targeted_direct_batch6_multi_v1": {
-    "jobs": [],
-    "checked_at": 1798905247.2612975,
-    "consecutive_failures": 1
-  },
-  "Medtronic": {
-    "jobs": [],
-    "checked_at": 1798905247.270537,
-    "consecutive_failures": 1
-  },
-  "Alkermes": {
-    "jobs": [],
-    "checked_at": 1798905249.083614,
-    "consecutive_failures": 1
-  },
-  "Refinitiv (LSEG)::targeted_direct_batch35_v1": {
-    "jobs": [],
-    "checked_at": 1798905249.3254158,
-    "consecutive_failures": 1
-  },
-  "Roche::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798905252.4684193,
-    "consecutive_failures": 1
-  },
-  "ResMed::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798905253.159583,
-    "consecutive_failures": 1
-  },
-  "Thermo Fisher Scientific::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798905253.3090274,
-    "consecutive_failures": 1
-  },
-  "Fiserv::targeted_zero_deferred_batch17_v1": {
-    "jobs": [],
-    "checked_at": 1798905253.3094301,
-    "consecutive_failures": 1
   },
   "Edwards Lifesciences": {
     "jobs": [
@@ -35902,56 +35607,6 @@
     "checked_at": 1798905254.2484837,
     "consecutive_failures": 0
   },
-  "DocuSign::large_nonlive_batch8_v2": {
-    "jobs": [],
-    "checked_at": 1798905260.2493932,
-    "consecutive_failures": 1
-  },
-  "Boston Consulting Group (BCG)": {
-    "jobs": [],
-    "checked_at": 1798905261.916862,
-    "consecutive_failures": 1
-  },
-  "VMware (Broadcom)::zero_only_batch20_v1": {
-    "jobs": [],
-    "checked_at": 1798905264.5216098,
-    "consecutive_failures": 1
-  },
-  "NXP Semiconductors::zero_only_batch20_v1": {
-    "jobs": [],
-    "checked_at": 1798905278.21447,
-    "consecutive_failures": 1
-  },
-  "IQVIA::ireland_dedicated_v1": {
-    "jobs": [],
-    "checked_at": 1798905300.8370512,
-    "consecutive_failures": 1
-  },
-  "Schneider Electric::targeted_bulk_batch18_v1": {
-    "jobs": [],
-    "checked_at": 1798905303.8186376,
-    "consecutive_failures": 1
-  },
-  "Stryker::targeted_zero_deferred_batch13_v1": {
-    "jobs": [],
-    "checked_at": 1798905332.440165,
-    "consecutive_failures": 1
-  },
-  "Intel::friend_logic_v1": {
-    "jobs": [],
-    "checked_at": 1798905338.5936048,
-    "consecutive_failures": 1
-  },
-  "Abbott::friend_logic_v1": {
-    "jobs": [],
-    "checked_at": 1798905341.9638388,
-    "consecutive_failures": 1
-  },
-  "BlackRock": {
-    "jobs": [],
-    "checked_at": 1798905365.2199798,
-    "consecutive_failures": 1
-  },
   "Bank of Ireland": {
     "jobs": [
       {
@@ -35973,69 +35628,565 @@
     "checked_at": 1798905365.9464266,
     "consecutive_failures": 0
   },
+  "Sky Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798921674.388412,
+    "consecutive_failures": 1
+  },
+  "Red Hat::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798921674.3896868,
+    "consecutive_failures": 1
+  },
+  "Slack::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798921674.3897102,
+    "consecutive_failures": 1
+  },
+  "Kepak Group::targeted_direct_batch7_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798921674.547989,
+    "consecutive_failures": 1
+  },
+  "SentinelOne": {
+    "jobs": [],
+    "checked_at": 1798921674.5784192,
+    "consecutive_failures": 1
+  },
+  "Johnson & Johnson": {
+    "jobs": [],
+    "checked_at": 1798921674.6203697,
+    "consecutive_failures": 1
+  },
+  "AerCap::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798921674.7696955,
+    "consecutive_failures": 1
+  },
+  "Micron Technology::targeted_direct_batch10_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798921674.8103187,
+    "consecutive_failures": 1
+  },
+  "Barclays::targeted_direct_batch48_v1": {
+    "jobs": [],
+    "checked_at": 1798921675.0646844,
+    "consecutive_failures": 1
+  },
+  "Aldi Ireland::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798921675.0689116,
+    "consecutive_failures": 1
+  },
+  "Energia Group::targeted_direct_batch5_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798921675.1566553,
+    "consecutive_failures": 1
+  },
+  "Texas Instruments::targeted_direct_batch11_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798921675.2630572,
+    "consecutive_failures": 1
+  },
+  "Forvis Mazars Ireland": {
+    "jobs": [],
+    "checked_at": 1798921675.325312,
+    "consecutive_failures": 1
+  },
+  "An Post::targeted_direct_batch76_anpost_rendered_oracle_v1": {
+    "jobs": [],
+    "checked_at": 1798921675.355492,
+    "consecutive_failures": 1
+  },
+  "Eli Lilly::targeted_direct_batch54_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798921675.6218827,
+    "consecutive_failures": 1
+  },
+  "GlaxoSmithKline (GSK)::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798921675.6385505,
+    "consecutive_failures": 1
+  },
+  "Nokia::targeted_direct_batch11_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798921675.8257675,
+    "consecutive_failures": 1
+  },
+  "Cook Medical::targeted_bulk_batch18_v1": {
+    "jobs": [],
+    "checked_at": 1798921675.92212,
+    "consecutive_failures": 1
+  },
+  "Goodbody::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798921675.9296875,
+    "consecutive_failures": 1
+  },
+  "Morgan Stanley::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798921675.94483,
+    "consecutive_failures": 1
+  },
+  "Waters Corporation::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798921676.0491788,
+    "consecutive_failures": 1
+  },
+  "Boehringer Ingelheim::targeted_direct_batch11_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798921676.1249557,
+    "consecutive_failures": 1
+  },
+  "Aon::targeted_direct_batch50_v1": {
+    "jobs": [],
+    "checked_at": 1798921676.4259646,
+    "consecutive_failures": 1
+  },
+  "Coloplast::targeted_direct_batch9_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798921676.4437919,
+    "consecutive_failures": 1
+  },
+  "Box::targeted_direct_batch10_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798921676.538361,
+    "consecutive_failures": 1
+  },
+  "Jazz Pharmaceuticals": {
+    "jobs": [],
+    "checked_at": 1798921676.8092556,
+    "consecutive_failures": 1
+  },
+  "HP (Hewlett-Packard)::friend_next4_v1": {
+    "jobs": [],
+    "checked_at": 1798921676.8106184,
+    "consecutive_failures": 1
+  },
+  "Aiven": {
+    "jobs": [],
+    "checked_at": 1798921676.8360848,
+    "consecutive_failures": 1
+  },
+  "Infosys::targeted_direct_batch81_multi7_cache_lock_v1": {
+    "jobs": [],
+    "checked_at": 1798921676.9465714,
+    "consecutive_failures": 1
+  },
+  "Visa::targeted_direct_batch79_multi5_backend_rotation_v1": {
+    "jobs": [],
+    "checked_at": 1798921677.22086,
+    "consecutive_failures": 1
+  },
+  "ICON plc::targeted_direct_batch61_high_yield_v1": {
+    "jobs": [],
+    "checked_at": 1798921677.2637036,
+    "consecutive_failures": 1
+  },
+  "S&P Global::friend_logic_v1": {
+    "jobs": [],
+    "checked_at": 1798921677.4959047,
+    "consecutive_failures": 1
+  },
+  "HCLTech::targeted_direct_batch63_stuck25_v1": {
+    "jobs": [],
+    "checked_at": 1798921677.5444336,
+    "consecutive_failures": 1
+  },
+  "Macquarie Group::targeted_direct_batch50_v1": {
+    "jobs": [],
+    "checked_at": 1798921677.7763798,
+    "consecutive_failures": 1
+  },
+  "DHL Ireland::targeted_direct_batch54_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798921678.2304742,
+    "consecutive_failures": 1
+  },
+  "Heineken Ireland::friend_next4_v1": {
+    "jobs": [],
+    "checked_at": 1798921678.6128116,
+    "consecutive_failures": 1
+  },
+  "IQVIA::ireland_dedicated_v1": {
+    "jobs": [],
+    "checked_at": 1798921679.003375,
+    "consecutive_failures": 1
+  },
+  "Oliver Wyman": {
+    "jobs": [],
+    "checked_at": 1798921679.211273,
+    "consecutive_failures": 1
+  },
+  "SuperValu / Musgrave::attempt2_plus_new_v2": {
+    "jobs": [],
+    "checked_at": 1798921680.8534648,
+    "consecutive_failures": 1
+  },
+  "Zendesk::targeted_bulk_batch18_v1": {
+    "jobs": [],
+    "checked_at": 1798921680.8625743,
+    "consecutive_failures": 1
+  },
+  "Baxter International::targeted_zero_deferred_batch13_v1": {
+    "jobs": [],
+    "checked_at": 1798921681.0524683,
+    "consecutive_failures": 1
+  },
+  "Stryker::targeted_zero_deferred_batch13_v1": {
+    "jobs": [],
+    "checked_at": 1798921681.0657856,
+    "consecutive_failures": 1
+  },
+  "Intel::friend_logic_v1": {
+    "jobs": [],
+    "checked_at": 1798921681.069542,
+    "consecutive_failures": 1
+  },
+  "Abbott::friend_logic_v1": {
+    "jobs": [],
+    "checked_at": 1798921681.0767007,
+    "consecutive_failures": 1
+  },
+  "Etsy": {
+    "jobs": [],
+    "checked_at": 1798921681.093839,
+    "consecutive_failures": 1
+  },
+  "Alkermes": {
+    "jobs": [],
+    "checked_at": 1798921681.2077484,
+    "consecutive_failures": 1
+  },
+  "Irish Distillers (Pernod Ricard)::targeted_direct_batch6_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798921681.7937264,
+    "consecutive_failures": 1
+  },
+  "Bord Gáis Energy::targeted_direct_batch6_multi_v1": {
+    "jobs": [],
+    "checked_at": 1798921681.8008046,
+    "consecutive_failures": 1
+  },
+  "ABP Food Group::targeted_direct_batch9_bulk_v1": {
+    "jobs": [],
+    "checked_at": 1798921682.867598,
+    "consecutive_failures": 1
+  },
+  "Viatris": {
+    "jobs": [],
+    "checked_at": 1798921683.1968338,
+    "consecutive_failures": 1
+  },
+  "Regeneron::targeted_zero_deferred_batch13_v1": {
+    "jobs": [],
+    "checked_at": 1798921683.4763792,
+    "consecutive_failures": 1
+  },
+  "Medtronic": {
+    "jobs": [],
+    "checked_at": 1798921683.5014946,
+    "consecutive_failures": 1
+  },
+  "Fiserv::targeted_zero_deferred_batch17_v1": {
+    "jobs": [],
+    "checked_at": 1798921684.8605063,
+    "consecutive_failures": 1
+  },
+  "ResMed::targeted_zero_deferred_batch17_v1": {
+    "jobs": [],
+    "checked_at": 1798921685.0134747,
+    "consecutive_failures": 1
+  },
+  "Thermo Fisher Scientific::targeted_zero_deferred_batch17_v1": {
+    "jobs": [],
+    "checked_at": 1798921685.2137158,
+    "consecutive_failures": 1
+  },
+  "Musgrave Group (SuperValu / Centra)::friend_next4_v1": {
+    "jobs": [],
+    "checked_at": 1798921686.446546,
+    "consecutive_failures": 1
+  },
+  "DocuSign::large_nonlive_batch8_v2": {
+    "jobs": [],
+    "checked_at": 1798921688.4135542,
+    "consecutive_failures": 1
+  },
+  "Haleon::targeted_direct_batch81_haleon_union_v1": {
+    "jobs": [],
+    "checked_at": 1798921689.7020514,
+    "consecutive_failures": 1
+  },
   "ING": {
     "jobs": [],
-    "checked_at": 1798905367.3117843,
+    "checked_at": 1798921690.4965894,
+    "consecutive_failures": 1
+  },
+  "Boston Consulting Group (BCG)": {
+    "jobs": [],
+    "checked_at": 1798921690.6517286,
     "consecutive_failures": 1
   },
   "Central Bank of Ireland": {
     "jobs": [],
-    "checked_at": 1798905368.010676,
+    "checked_at": 1798921690.8835053,
+    "consecutive_failures": 1
+  },
+  "BioMarin": {
+    "jobs": [
+      {
+        "company": "BioMarin",
+        "title": "(CW) Accounting Manager Accountant",
+        "location": "Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.biomarin.com/job/cw-accounting-manager-accountant/",
+        "source": "biomarin_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-24T23:56:06.193332+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "BioMarin",
+        "title": "(CW) QC Analyst",
+        "location": "Cork, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.biomarin.com/job/cw-qc-analyst/",
+        "source": "biomarin_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-11-20T14:03:08.545178+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "BioMarin",
+        "title": "QC Analyst – 4 Cycle Shift",
+        "location": "Cork, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.biomarin.com/job/qc-analyst-4-cycle-shift/",
+        "source": "biomarin_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-11T16:04:30.035605+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "BioMarin",
+        "title": "Manager – Data Strategy and Design (DSD), Data Analytics Science",
+        "location": "Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.biomarin.com/job/manager-data-strategy-and-design-dsd-data-analytics-science/",
+        "source": "biomarin_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-24T00:22:47.988096+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "BioMarin",
+        "title": "Head, Digital & Technology Sourcing",
+        "location": "Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.biomarin.com/job/head-digital-technology-sourcing/",
+        "source": "biomarin_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-10T07:54:21.847000+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "BioMarin",
+        "title": "(CW) Process Validation Engineer",
+        "location": "Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.biomarin.com/job/cw-process-validation-engineer/",
+        "source": "biomarin_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-24T23:56:06.193332+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "BioMarin",
+        "title": "Maintenance Technician",
+        "location": "Cork, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.biomarin.com/job/maintenance-technician/",
+        "source": "biomarin_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-09T18:33:07.595662+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "BioMarin",
+        "title": "Associate Director, Internal Audit",
+        "location": "Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.biomarin.com/job/associate-director-internal-audit/",
+        "source": "biomarin_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-22T01:49:00.647913+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "BioMarin",
+        "title": "QA Associate – Drug Substance",
+        "location": "Cork, Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.biomarin.com/job/qa-associate-drug-substance/",
+        "source": "biomarin_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-11-26T14:40:00.820114+00:00",
+        "posted_age_known": false
+      },
+      {
+        "company": "BioMarin",
+        "title": "Director, Enterprise Talent Development",
+        "location": "Ireland",
+        "posted_text": "Unknown",
+        "posted_days_ago": 9999.0,
+        "employment_type": "Unspecified",
+        "url": "https://www.biomarin.com/job/director-enterprise-talent-development/",
+        "source": "biomarin_direct",
+        "visa_sponsorship": "not_mentioned",
+        "visa_snippet": null,
+        "new_since_last_check": false,
+        "first_seen_at": "2026-12-22T01:49:00.647913+00:00",
+        "posted_age_known": false
+      }
+    ],
+    "checked_at": 1798921691.0341773,
+    "consecutive_failures": 0
+  },
+  "BlackRock": {
+    "jobs": [],
+    "checked_at": 1798921691.9599793,
     "consecutive_failures": 1
   },
   "Deutsche Bank::friend_logic_v1": {
     "jobs": [],
-    "checked_at": 1798905369.7691307,
+    "checked_at": 1798921692.5172696,
     "consecutive_failures": 1
   },
-  "Advanced Micro Devices (AMD)::next_recovery_batch7_v1": {
+  "Roche::targeted_zero_deferred_batch17_v1": {
     "jobs": [],
-    "checked_at": 1798905374.0993335,
-    "consecutive_failures": 1
-  },
-  "Laya Healthcare::friend_nonlive_batch10_v1": {
-    "jobs": [],
-    "checked_at": 1798905374.3406792,
-    "consecutive_failures": 1
-  },
-  "AXA Ireland::zero_only_batch20_v1": {
-    "jobs": [],
-    "checked_at": 1798905381.4095542,
-    "consecutive_failures": 1
-  },
-  "Susquehanna International Group (SIG)::friend_nonlive_batch10_v1": {
-    "jobs": [],
-    "checked_at": 1798905383.775535,
-    "consecutive_failures": 1
-  },
-  "Guidewire": {
-    "jobs": [],
-    "checked_at": 1798905385.8591244,
+    "checked_at": 1798921692.9136748,
     "consecutive_failures": 1
   },
   "SAP": {
     "jobs": [],
-    "checked_at": 1798905389.0036967,
+    "checked_at": 1798921694.9491422,
+    "consecutive_failures": 1
+  },
+  "Refinitiv (LSEG)::targeted_direct_batch35_v1": {
+    "jobs": [],
+    "checked_at": 1798921695.8456328,
     "consecutive_failures": 1
   },
   "Illumina": {
     "jobs": [],
-    "checked_at": 1798905389.0985756,
+    "checked_at": 1798921696.0242467,
     "consecutive_failures": 1
   },
-  "Biotronik": {
+  "Morningstar::targeted_direct_batch35_v1": {
     "jobs": [],
-    "checked_at": 1798905392.9834604,
+    "checked_at": 1798921696.401053,
+    "consecutive_failures": 1
+  },
+  "Revvity (PerkinElmer)::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798921697.60014,
+    "consecutive_failures": 1
+  },
+  "Merit Medical::workday_dedicated_v1": {
+    "jobs": [],
+    "checked_at": 1798921698.0322926,
+    "consecutive_failures": 1
+  },
+  "Guidewire": {
+    "jobs": [],
+    "checked_at": 1798921698.1787589,
     "consecutive_failures": 1
   },
   "Bruker": {
     "jobs": [],
-    "checked_at": 1798905393.2306762,
+    "checked_at": 1798921699.509404,
+    "consecutive_failures": 1
+  },
+  "VMware (Broadcom)::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798921700.4886823,
+    "consecutive_failures": 1
+  },
+  "Biotronik": {
+    "jobs": [],
+    "checked_at": 1798921700.566209,
     "consecutive_failures": 1
   },
   "Smurfit Westrock": {
     "jobs": [],
-    "checked_at": 1798905396.2245924,
+    "checked_at": 1798921703.151593,
+    "consecutive_failures": 1
+  },
+  "NXP Semiconductors::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798921707.5736678,
+    "consecutive_failures": 1
+  },
+  "Laya Healthcare::friend_nonlive_batch10_v1": {
+    "jobs": [],
+    "checked_at": 1798921710.771981,
+    "consecutive_failures": 1
+  },
+  "Susquehanna International Group (SIG)::friend_nonlive_batch10_v1": {
+    "jobs": [],
+    "checked_at": 1798921715.01237,
+    "consecutive_failures": 1
+  },
+  "Schneider Electric::targeted_bulk_batch18_v1": {
+    "jobs": [],
+    "checked_at": 1798921743.7327385,
+    "consecutive_failures": 1
+  },
+  "Advanced Micro Devices (AMD)::next_recovery_batch7_v1": {
+    "jobs": [],
+    "checked_at": 1798921815.4844046,
+    "consecutive_failures": 1
+  },
+  "AXA Ireland::zero_only_batch20_v1": {
+    "jobs": [],
+    "checked_at": 1798921828.053893,
     "consecutive_failures": 1
   }
 }
